@@ -1,0 +1,45 @@
+.top-bar {
+    display: flex;
+    width: 100%;
+    height: 50px;
+}
+
+/* Side color panels */
+.top-side {
+    width: 80px; /* adjust thickness */
+}
+
+.top-side.left {
+    background-color: var(--land-color);
+}
+
+.top-side.right {
+    background-color: var(--land-color);
+}
+
+/* Center section */
+.top-center {
+    flex: 1;
+    background-color: var(--company-color);
+
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    padding: 0 20px;
+}
+
+/* Content inside center */
+.top-right-content {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.top-right-content a {
+    color: var(--text-bright);
+    text-decoration: none;
+}
+
+.search-bar {
+    padding: 5px;
+}
