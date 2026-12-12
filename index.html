@@ -3,10 +3,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Middle Earth — The Land of Lord of the Rings</title>
+<title>Middle Earth Epic Universse Concept Land</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Cinzel:wght@400;600;700&family=Cinzel+Decorative:wght@400;700&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Jim+Nightshade&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Jim+Nightshade&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&family=Uncial+Antiqua&display=swap" rel="stylesheet">
 <style>
   :root {
     --green-deep:   #0d1f0f;
@@ -19,6 +22,33 @@
     --white-dim:    rgba(245,242,234,0.7);
     --white-faint:  rgba(245,242,234,0.35);
   }
+
+
+  /* Body font */
+  body {
+      font-family: "Source Sans 3", sans-serif;
+      font-weight: 400;
+  }
+
+  /* Main headings */
+  h1, h2, h3, h4, h5, h6 {
+      font-family: "Bricolage Grotesque", sans-serif;
+      font-weight: 700;
+  }
+
+  /* Decorative font */
+  .jim-nightshade-regular {
+      font-family: "Jim Nightshade", cursive;
+      font-weight: 400;
+      font-style: normal;
+  }
+
+  .uncial-antiqua-regular {
+    font-family: "Uncial Antiqua", system-ui;
+    font-weight: 400;
+    font-style: normal;
+  }
+
 
   * { margin: 0; padding: 0; box-sizing: border-box; }
   html { scroll-behavior: smooth; }
@@ -69,12 +99,13 @@
   .header-upper svg { width: 22px; height: 22px; fill: currentColor; }
 
   .header-lower {
-    background: var(--green-mid);
-    border-bottom: 2px solid var(--gold-dark);
-    display: flex;
-    align-items: center;
-    padding: 0 2.5rem 0 20rem;
-    min-height: 62px;
+      background: var(--green-mid);
+      border-bottom: 2px solid var(--gold-dark);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0 2.5rem;
+      min-height: 62px;
   }
 
   /* Logo stacked on two lines */
@@ -88,14 +119,14 @@
     gap: 0.1rem;
   }
   .header-logo .logo-main {
-    font-family: 'Cinzel Decorative', serif;
+    font-family: "Jim Nightshade", cursive;
     font-size: 1rem;
     color: var(--gold);
     letter-spacing: 0.06em;
     line-height: 1.2;
   }
   .header-logo .logo-sub {
-    font-family: 'Cinzel', serif;
+    font-family: "Jim Nightshade", cursive;
     font-size: 0.58rem;
     color: var(--white-dim);
     letter-spacing: 0.14em;
@@ -134,71 +165,7 @@
   .header-nav a:hover { color: var(--gold-light); }
   .header-nav a:hover::after { left: 0.7rem; right: 0.7rem; }
 
-  /* ─── SEARCH OVERLAY ───────────────────────────────── */
-  #search-overlay {
-    position: fixed;
-    inset: 0;
-    background: rgba(13,31,15,0.93);
-    backdrop-filter: blur(12px);
-    z-index: 2000;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    opacity: 0;
-    pointer-events: none;
-    transition: opacity 0.3s;
-  }
-  #search-overlay.open { opacity: 1; pointer-events: all; }
-  .search-box { width: min(640px, 90vw); text-align: center; }
-  .search-box h2 {
-    font-family: 'Cinzel Decorative', serif;
-    color: var(--gold);
-    font-size: 1.5rem;
-    margin-bottom: 1.5rem;
-    letter-spacing: 0.05em;
-  }
-  .search-input-wrap {
-    display: flex;
-    border: 1px solid var(--gold);
-    border-radius: 4px;
-    overflow: hidden;
-  }
-  #search-input {
-    flex: 1;
-    background: rgba(255,255,255,0.05);
-    border: none;
-    color: var(--white);
-    font-family: 'Bricolage Grotesque', sans-serif;
-    font-size: 1.1rem;
-    padding: 0.9rem 1.2rem;
-    outline: none;
-  }
-  #search-input::placeholder { color: var(--white-faint); }
-  .search-submit {
-    background: var(--gold);
-    border: none;
-    padding: 0 1.2rem;
-    cursor: pointer;
-    color: var(--green-deep);
-    font-size: 1.1rem;
-  }
-  .search-close {
-    margin-top: 1.5rem;
-    background: none;
-    border: 1px solid rgba(201,168,76,0.4);
-    color: var(--gold);
-    font-family: 'Cinzel', serif;
-    font-size: 0.72rem;
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
-    padding: 0.6rem 1.8rem;
-    cursor: pointer;
-    border-radius: 2px;
-    transition: background 0.2s, color 0.2s;
-  }
-  .search-close:hover { background: var(--gold); color: var(--green-deep); }
-
-  /* ─── HERO — centered layout ───────────────────────── */
+  /* ─── HERO - centered layout ───────────────────────── */
   .hero {
     height: 100vh;
     min-height: 600px;
@@ -220,7 +187,7 @@
     inset: 0;
     background:
       linear-gradient(to bottom, rgba(13,31,15,0.4) 0%, rgba(13,31,15,0.65) 60%, var(--green-deep) 100%),
-      url('hero-background.jpg') center/cover no-repeat;
+      url('images/hero-background.jpg') center/cover no-repeat;
     background-color: var(--green-mid); /* fallback color if image not yet added */
   }
 
@@ -243,7 +210,7 @@
   }
 
   .hero-title {
-    font-family: 'Cinzel Decorative', serif;
+    font-family: "Jim Nightshade", cursive;
     font-size: clamp(2.8rem, 6vw, 5.5rem);
     color: var(--white);
     line-height: 1.1;
@@ -642,8 +609,9 @@
   .dining-img-prancing-pony    { background-image: url('images/prancing-pony.jpg'); }
   .dining-img-rosies-garden    { background-image: url('images/rosies-garden.jpg'); }
   .dining-img-dwarven-delights { background-image: url('images/dwarven.jpg'); }
-  .dining-img-elven-bakery     { background-image: url('images/elven-bakery.jpg'); }
+  .dining-img-elven-bakery     { background-image: url('images/elven_bakery.jpg'); }
   .dining-img-heathertoes-grub { background-image: url('images/heathertoes-grub.jpg'); }
+  .dining-img-green-dragon { background-image: url('images/green-dragon.jpg'); }
 
   .dining-body { padding: 1rem 1.1rem 1.3rem; }
 
@@ -718,21 +686,448 @@
     color: var(--white-faint);
     font-style: italic;
   }
+
+/* ==================================================
+   MIDDLE EARTH REDESIGN
+   Universal-inspired visual direction
+   ================================================== */
+
+:root {
+    --green-deep: #18392c;
+    --green-mid: #28543f;
+    --green-light: #e9eee9;
+    --gold: #c4a45a;
+    --gold-light: #d8bd7b;
+    --gold-dark: #92753c;
+    --white: #ffffff;
+    --white-dim: #e2e8e3;
+    --white-faint: #b9c4bb;
+
+    --page-background: #ffffff;
+    --text-dark: #202923;
+    --border-color: #d9dfda;
+}
+
+* {
+    box-shadow: none !important;
+    text-shadow: none !important;
+}
+
+body {
+    font-family: 'Inter', Arial, sans-serif;
+    background: var(--page-background);
+    color: var(--text-dark);
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* HEADER */
+
+#site-header {
+    box-shadow: none !important;
+}
+
+.header-upper {
+    background: var(--green-deep);
+    border: none;
+    padding: 8px 5%;
+}
+
+.header-lower {
+    background: var(--green-deep);
+    border-bottom: 1px solid #dddddd;
+    padding: 0 5%;
+    min-height: 76px;
+}
+
+.header-logo .logo-main {
+    font-family: 'Inter', Arial, sans-serif;
+    font-size: 1.2rem;
+    font-weight: 800;
+    color: var(--gold-light);
+    letter-spacing: -0.04em;
+}
+
+.header-logo .logo-sub {
+    font-family: 'Inter', Arial, sans-serif;
+    font-size: 0.65rem;
+    color: var(--gold-light);
+    letter-spacing: 0.06em;
+}
+
+.header-nav a {
+    font-family: 'Inter', Arial, sans-serif;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    color: var(--gold-light);
+    padding: 1.5rem 1rem;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 680px;
+}
+
+.hero-title {
+    font-family: "Jim Nightshade", cursive;
+    font-weight: 800;
+    font-size: clamp(3rem, 7vw, 6rem);
+    letter-spacing: -0.05em;
+}
+
+.hero-subtitle {
+    font-family: "Jim Nightshade", cursive;
+    font-weight: 600;
+    color: var(--gold-light);
+}
+
+.hero-eyebrow {
+    font-family: 'Inter', Arial, sans-serif;
+    letter-spacing: 0.12em;
+    font-weight: 700;
+}
+
+.hero-tagline {
+    font-style: normal;
+    font-weight: 400;
+}
+
+/* INFORMATION */
+
+.info-section {
+    background: #f3f5f3;
+    color: var(--text-dark);
+    padding: 5rem 8%;
+}
+
+.info-tagline {
+    font-family: 'Inter', Arial, sans-serif;
+    color: #244a36;
+    font-weight: 800;
+    letter-spacing: -0.035em;
+}
+
+.info-desc {
+    color: #46544a;
+    font-weight: 400;
+}
+
+/* SLIDESHOW */
+
+.slideshow-section {
+    background: #ffffff !important;
+}
+
+.slide-dots {
+    background: #244a36;
+}
+
+.slide-nav {
+    background: #244a36;
+    border: none;
+    border-radius: 50%;
+}
+
+/* SECTION HEADINGS */
+
+.section-title {
+    font-family: 'Inter', Arial, sans-serif;
+    font-weight: 800;
+    color: #244a36;
+    letter-spacing: -0.04em;
+}
+
+.section-desc {
+    font-style: normal;
+    color: #626d65;
+}
+
+/* ATTRACTIONS */
+
+.todo-section,
+.dining-section {
+    background: #f5f6f5;
+    padding: 5rem 7%;
+}
+
+.attractions-grid {
+    max-width: 1250px;
+    gap: 1.5rem;
+}
+
+.attraction-card,
+.dining-card {
+    background: #ffffff;
+    border: 1px solid #e0e4e0;
+    border-radius: 4px;
+    transition: border-color 0.2s;
+}
+
+.attraction-card:hover,
+.dining-card:hover {
+    transform: none;
+    border-color: #9aaa9e;
+}
+
+.card-img {
+    height: 240px;
+}
+
+.card-body {
+    padding: 1.5rem;
+}
+
+.card-title,
+.dining-title {
+    font-family: 'Inter', Arial, sans-serif;
+    color: #244a36;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+}
+
+.card-desc,
+.dining-desc {
+    color: #515c54;
+    font-weight: 400;
+}
+
+/* TAGS */
+
+.card-tags {
+    gap: 0.5rem;
+}
+
+.tag,
+.dtag {
+    font-family: 'Inter', Arial, sans-serif;
+    font-size: 0.65rem;
+    font-weight: 700;
+    letter-spacing: 0.025em;
+    padding: 0.3rem 0.65rem;
+    border-radius: 3px;
+    border: none;
+}
+
+.tag-family,
+.tag-kids {
+    background: #e5eee5;
+    color: #285b38;
+}
+
+.tag-interactive,
+.tag-character {
+    background: #e7edf5;
+    color: #34577b;
+}
+
+.tag-thrill,
+.tag-coaster {
+    background: #f5e6e3;
+    color: #9a3e30;
+}
+
+.tag-motion {
+    background: #eee8f5;
+    color: #684a85;
+}
+
+.tag-dining,
+.tag-show {
+    background: #f5eddc;
+    color: #806127;
+}
+
+.dtag-sitdown {
+    background: #e5eee5;
+    color: #285b38;
+}
+
+.dtag-quick {
+    background: #e7edf5;
+    color: #34577b;
+}
+
+.dtag-snack {
+    background: #f5eddc;
+    color: #806127;
+}
+
+/* BUTTONS */
+
+.btn-learn {
+    font-family: 'Inter', Arial, sans-serif;
+    font-weight: 700;
+    letter-spacing: 0;
+    text-transform: none;
+    border-radius: 3px;
+    background: #28543f;
+    color: #ffffff;
+    border: 1px solid #28543f;
+    padding: 0.7rem 1.4rem;
+}
+
+.btn-learn:hover {
+    background: #18392c;
+    color: #ffffff;
+}
+
+/* DINING */
+
+.dining-section .section-title {
+    color: #244a36;
+}
+
+.dining-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.5rem;
+}
+
+.dining-img {
+    height: 190px;
+}
+
+.dining-body {
+    padding: 1.3rem;
+}
+
+/* VIDEO SECTION */
+
+.video-section {
+    background: #ffffff;
+    padding: 5rem 7%;
+}
+
+.video-section .section-header {
+    margin-bottom: 3rem;
+}
+
+.video-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.5rem;
+    max-width: 1250px;
+    margin: auto;
+}
+
+.video-card {
+    background: #ffffff;
+    border: 1px solid #dce2dd;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.video-placeholder {
+    aspect-ratio: 16 / 9;
+    background: #203e30;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.video-play {
+    width: 64px;
+    height: 64px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #ffffff;
+    border: 2px solid #ffffff;
+    border-radius: 50%;
+    font-size: 1.4rem;
+}
+
+.video-card-content {
+    padding: 1.25rem;
+}
+
+.video-card-content h3 {
+    font-family: 'Inter', Arial, sans-serif;
+    color: #244a36;
+    font-size: 1.1rem;
+    font-weight: 800;
+}
+
+.video-card-content p {
+    color: #657067;
+}
+
+.video-source {
+    font-size: 0.8rem;
+    color: #66736a;
+    margin-top: 0.75rem;
+}
+
+/* FOOTER */
+
+footer {
+    background: #173729;
+    border: none;
+}
+
+.footer-logo {
+    font-family: 'Inter', Arial, sans-serif;
+    font-weight: 800;
+}
+
+.footer-links a {
+    font-family: 'Inter', Arial, sans-serif;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 850px) {
+    .header-lower {
+        padding: 0 1rem;
+        flex-wrap: wrap;
+    }
+
+    .header-nav {
+        flex-wrap: wrap;
+    }
+
+    .info-section {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+        padding: 3rem 1.5rem;
+    }
+
+    .attractions-grid,
+    .dining-grid,
+    .video-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .todo-section,
+    .dining-section,
+    .video-section {
+        padding: 3rem 1.25rem;
+    }
+
+    .hero {
+        min-height: 600px;
+    }
+
+    .header-upper {
+        padding: 0.5rem 1rem;
+    }
+}
+
+@media (max-width: 500px) {
+    .header-nav a {
+        padding: 0.7rem 0.5rem;
+        font-size: 0.68rem;
+    }
+
+    .hero-title {
+        font-size: 3rem;
+    }
+}
+
 </style>
 </head>
 <body>
-
-<div id="search-overlay" role="dialog" aria-modal="true">
-  <div class="search-box">
-    <h2>Search Middle Earth</h2>
-    <div class="search-input-wrap">
-      <input id="search-input" type="text" placeholder="Search attractions, dining, characters…" autocomplete="off">
-      <button class="search-submit" aria-label="Search">&#8594;</button>
-    </div>
-    <br>
-    <button class="search-close" onclick="closeSearch()">Close</button>
-  </div>
-</div>
 
 <header id="site-header">
 
@@ -742,11 +1137,6 @@
         <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/>
       </svg>
     </a>
-    <button onclick="openSearch()" aria-label="Search">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-        <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
-      </svg>
-    </button>
     <a href="https://youtube.com/@pizzacaptain583" target="_blank" rel="noopener" aria-label="YouTube">
       <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
         <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
@@ -756,15 +1146,14 @@
 
   <div class="header-lower">
     <a href="#home" class="header-logo">
-      <span class="logo-main">Middle Earth</span>
-      <span class="logo-sub">The Land of Lord of the Rings</span>
+      <span class="logo-main" style="font-family: 'Uncial Antiqua', system-ui;">Middle Earth</span>
+      <span class="logo-sub" style="font-family: 'Uncial Antiqua', system-ui;">The Land of Lord of the Rings</span>
     </a>
-    <div class="header-divider"></div>
     <nav aria-label="Main navigation">
       <ul class="header-nav">
         <li><a href="#attractions">Attractions</a></li>
         <li><a href="#dining">Dining</a></li>
-        <li><a href="#characters">Characters</a></li>
+        <li><a href="#videos">Videos</a></li>
         <li><a href="#map">Map</a></li>
       </ul>
     </nav>
@@ -776,22 +1165,15 @@
 <main>
 <section id="home">
 
-  <!-- HERO — content is centered on the page -->
+  <!-- HERO - content is centered on the page -->
   <div class="hero">
     <div class="hero-bg">
-      <!--
-        ADD YOUR HERO IMAGE:
-        In the CSS above, find .hero-bg and update the url() to your image:
-        url('your-hero-image.jpg')
-        Recommended size: 1920x1080px or larger
-      -->
+        
     </div>
 
     <div class="hero-content">
-      <p class="hero-eyebrow">Welcome to</p>
-      <h1 class="hero-title">Middle Earth</h1>
-      <p class="hero-subtitle">The Land of Lord of the Rings</p>
-      <p class="hero-tagline">Tag line</p>
+      <h1 class="hero-title" style="font-family: 'Uncial Antiqua', system-ui;">Middle Earth</h1>
+      <p class="hero-subtitle" style="font-family: 'Uncial Antiqua', system-ui;">The Land of Lord of the Rings</p>
       <div class="hero-cta-row">
         <a href="#attractions" class="btn-learn" style="padding:0.75rem 2rem;font-size:0.7rem;">Explore Now</a>
         <a href="#map" class="btn-learn" style="padding:0.75rem 2rem;font-size:0.7rem;border-color:rgba(245,242,234,0.25);color:var(--white);">View Map</a>
@@ -807,7 +1189,7 @@
       <img src="images/lord-rings-png-logo-16.png" alt="Middle Earth emblem" style="width:220px;height:auto;">
     </div>
     <div class="info-text-side">
-      <p class="info-tagline fade-in stagger-1">From the Quaint Hobbiton<br>to the Elegant Rivendell</p>
+      <p class="info-tagline fade-in stagger-1" style="font-family: 'Uncial Antiqua', system-ui;">From the Quaint Hobbiton<br>to the Elegant Rivendell</p>
       <div class="info-divider"></div>
       <p class="info-desc fade-in stagger-2">Middle Earth offers a glimpse into the magical world of Tolkien's creation. Travel through 4 distinct regions, each with attractions, character meets, and unique world class attractions.</p>
     </div>
@@ -837,19 +1219,6 @@
     <div class="slide-dots" id="slideDots"></div>
   </section>
 
-  <!-- VIDEO
-       To use your real video: remove the .video-placeholder div and uncomment the iframe below -->
-  <section class="video-section">
-    <p class="video-label">Walk Through</p>
-    <div class="video-frame-wrap">
-      <div class="video-placeholder">
-        <div class="play-btn" aria-label="Play video">&#9654;</div>
-        <p class="video-caption">Watch the Official Walkthrough of Middle Earth</p>
-      </div>
-      <!-- <iframe width="100%" height="100%" src="https://www.youtube.com/embed/YOUR_VIDEO_ID" frameborder="0" allowfullscreen></iframe> -->
-    </div>
-  </section>
-
   <!-- THINGS TO DO
        Add images named: attraction-hobbits-tale.jpg, attraction-bamfurlong-farm.jpg, etc. -->
   <section class="todo-section" id="attractions">
@@ -866,11 +1235,12 @@
         <div class="card-body">
           <div class="card-tags">
             <span class="tag tag-family">Family</span>
-            <span class="tag tag-interactive">Interactive</span>
+            <span class="tag tag-interactive">Water</span>
           </div>
           <h3 class="card-title">There and Back Again: A Hobbit's Tale</h3>
           <p class="card-desc">Bilbo Baggins retells his epic journey to his nephew Frodo who has just moved into Bag End.</p>
-          <button class="btn-learn">Learn More</button>
+          <button class="btn-learn">POV</button>
+          <button class="btn-learn">Queue</button>
         </div>
       </div>
 
@@ -879,11 +1249,10 @@
         <div class="card-body">
           <div class="card-tags">
             <span class="tag tag-kids">Kid-Friendly</span>
-            <span class="tag tag-interactive">Interactive</span>
+            <span class="tag tag-interactive">Playground</span>
           </div>
           <h3 class="card-title">Bamfurlong's Farm</h3>
           <p class="card-desc">Made for all ages, this interactive farm grounds allows young visitors to play.</p>
-          <button class="btn-learn">Learn More</button>
         </div>
       </div>
 
@@ -896,7 +1265,8 @@
           </div>
           <h3 class="card-title">Gwaihir Flight: Adventure Over Middle-Earth</h3>
           <p class="card-desc">Let Gwaihir, the Great Eagle, be your guide as you soar over the breathtaking landscapes of Middle-earth.</p>
-          <button class="btn-learn">Learn More</button>
+          <button class="btn-learn">POV</button>
+          <button class="btn-learn">Queue</button>
         </div>
       </div>
 
@@ -909,7 +1279,6 @@
           </div>
           <h3 class="card-title">The Stage of Elrond</h3>
           <p class="card-desc">Experience the magic of Middle-earth through captivating performances and storytelling.</p>
-          <button class="btn-learn">Learn More</button>
         </div>
       </div>
 
@@ -922,7 +1291,8 @@
           </div>
           <h3 class="card-title">The Lord of the Rings: Journey to Mordor</h3>
           <p class="card-desc">As Frodo Baggins, Samwise Gamgee, and Gollum embark on their perilous quest to destroy The Ring, you'll experience a thrilling ride.</p>
-          <button class="btn-learn">Learn More</button>
+          <button class="btn-learn">POV</button>
+          <button class="btn-learn">Queue</button>
         </div>
       </div>
 
@@ -930,12 +1300,10 @@
         <div class="card-img card-img-treebeard"></div>
         <div class="card-body">
           <div class="card-tags">
-            <span class="tag tag-interactive">Interactive</span>
             <span class="tag tag-character">Character Meet</span>
           </div>
           <h3 class="card-title">Treebeard</h3>
           <p class="card-desc">Meet the wise and ancient Treebeard, guardian of the Ents and protector of the forest.</p>
-          <button class="btn-learn">Learn More</button>
         </div>
       </div>
 
@@ -957,7 +1325,17 @@
           <span class="dtag dtag-sitdown">Sit Down Dining</span>
           <h3 class="dining-title">The Prancing Pony</h3>
           <p class="dining-desc">Sit down in the iconic pub, where the atmosphere is as rich as the ale.</p>
-          <button class="btn-learn" style="font-size:0.6rem;padding:0.45rem 1.1rem;">Learn More</button>
+          
+        </div>
+      </div>
+
+      <div class="dining-card fade-in stagger-2">
+        <div class="dining-img dining-img-heathertoes-grub"></div>
+        <div class="dining-body">
+          <span class="dtag dtag-quick">Quick Service</span>
+          <h3 class="dining-title">Heathertoes Grub</h3>
+          <p class="dining-desc">Portside of Bree, this location offers the catch of the day.</p>
+          
         </div>
       </div>
 
@@ -967,7 +1345,17 @@
           <span class="dtag dtag-quick">Quick Service</span>
           <h3 class="dining-title">Rosie's Garden</h3>
           <p class="dining-desc">A delightful spot for the young adventurer to enjoy fresh meals.</p>
-          <button class="btn-learn" style="font-size:0.6rem;padding:0.45rem 1.1rem;">Learn More</button>
+          
+        </div>
+      </div>
+
+      <div class="dining-card fade-in stagger-2">
+        <div class="dining-img dining-img-green-dragon"></div>
+        <div class="dining-body">
+          <span class="dtag dtag-quick">Bar</span>
+          <h3 class="dining-title">Green Dragon</h3>
+          <p class="dining-desc">Enjoy a warm and inviting atmosphere with a selection of fine drinks and hearty meals.</p>
+          
         </div>
       </div>
 
@@ -977,7 +1365,7 @@
           <span class="dtag dtag-snack">Snack &amp; Beverages</span>
           <h3 class="dining-title">Dwarven Delights</h3>
           <p class="dining-desc">Enjoy Dwarven delicacies forged in the tradition of Erebor.</p>
-          <button class="btn-learn" style="font-size:0.6rem;padding:0.45rem 1.1rem;">Learn More</button>
+          
         </div>
       </div>
 
@@ -987,17 +1375,7 @@
           <span class="dtag dtag-snack">Snack &amp; Beverages</span>
           <h3 class="dining-title">Elven Bakery</h3>
           <p class="dining-desc">Freshly baked pastries and breads made with ingredients from the elven groves.</p>
-          <button class="btn-learn" style="font-size:0.6rem;padding:0.45rem 1.1rem;">Learn More</button>
-        </div>
-      </div>
-
-      <div class="dining-card fade-in stagger-2">
-        <div class="dining-img dining-img-heathertoes-grub"></div>
-        <div class="dining-body">
-          <span class="dtag dtag-quick">Quick Service</span>
-          <h3 class="dining-title">Heathertoe's Grub</h3>
-          <p class="dining-desc">Portside of Bree, this location offers the catch of the day.</p>
-          <button class="btn-learn" style="font-size:0.6rem;padding:0.45rem 1.1rem;">Learn More</button>
+          
         </div>
       </div>
 
@@ -1009,30 +1387,18 @@
 
 <!-- ── FOOTER ──────────────────────────────────────── -->
 <footer>
-  <div class="footer-ornament">Middle Earth</div>
-  <div class="footer-logo">The Lands of Lord of the Rings</div>
+  <div class="footer-ornament" style="font-family: 'Uncial Antiqua', system-ui;">Middle Earth</div>
+  <div class="footer-logo" style="font-family: 'Uncial Antiqua', system-ui;">The Lands of Lord of the Rings</div>
   <ul class="footer-links">
     <li><a href="#attractions">Attractions</a></li>
     <li><a href="#dining">Dining</a></li>
-    <li><a href="#characters">Characters</a></li>
+    <li><a href="#videos">Videos</a></li>
     <li><a href="#map">Map</a></li>
   </ul>
   <p class="footer-copy">Dominic Saksa</p>
 </footer>
 
 <script>
-  // Search overlay
-  function openSearch() {
-    document.getElementById('search-overlay').classList.add('open');
-    setTimeout(() => document.getElementById('search-input').focus(), 100);
-  }
-  function closeSearch() {
-    document.getElementById('search-overlay').classList.remove('open');
-  }
-  document.getElementById('search-overlay').addEventListener('click', function(e) {
-    if (e.target === this) closeSearch();
-  });
-  document.addEventListener('keydown', e => { if (e.key === 'Escape') closeSearch(); });
 
   // Slideshow
   const track = document.getElementById('slideTrack');
