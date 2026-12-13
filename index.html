@@ -1,1452 +1,614 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Middle Earth Epic Universse Concept Land</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Jim+Nightshade&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap" rel="stylesheet">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Jim+Nightshade&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&family=Uncial+Antiqua&display=swap" rel="stylesheet">
-<style>
-  :root {
-    --green-deep:   #0d1f0f;
-    --green-mid:    #1a3d2b;
-    --green-light:  #4a7c5f;
-    --gold:         #c9a84c;
-    --gold-light:   #e8c96a;
-    --gold-dark:    #8b6914;
-    --white:        #f5f2ea;
-    --white-dim:    rgba(245,242,234,0.7);
-    --white-faint:  rgba(245,242,234,0.35);
-  }
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#18392c">
+  <title>Middle-earth, The Land of The Lord of the Rings</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Uncial+Antiqua&display=swap" rel="stylesheet">
+  <style>
+    :root{--green-deep:#18392c;--green-mid:#28543f;--green-light:#e9eee9;--gold:#c4a45a;--gold-light:#d8bd7b;--gold-dark:#92753c;--white:#fff;--white-dim:#e2e8e3;--page:#fff;--text:#202923;--muted:#626d65;--border:#dce2dd;--soft:#f5f7f5}
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth;scroll-padding-top:105px}
+    body{background:var(--page);color:var(--text);font:16px/1.6 Inter,Arial,sans-serif;overflow-x:hidden}
+    img{display:block;max-width:100%}a{color:inherit}button{font:inherit}
+    #site-header{position:sticky;top:0;z-index:1000;background:var(--green-deep)}
+    .header-upper{min-height:34px;display:flex;align-items:center;justify-content:flex-end;gap:18px;padding:5px 5%;background:#122d22}
+    .header-upper a{display:inline-flex;align-items:center;color:var(--gold-light);transition:.2s}
+    .header-upper a:hover{color:#fff;transform:translateY(-1px)}
+    .header-upper svg{width:18px;height:18px;fill:currentColor}
+    .header-lower{min-height:76px;display:flex;align-items:center;justify-content:center;gap:34px;padding:0 5%;border-bottom:1px solid #ffffff26}
+    .header-logo{display:flex;flex-direction:column;flex-shrink:0;text-decoration:none;line-height:1.25}
+    .logo-main{color:var(--gold-light);font-family:"Uncial Antiqua",serif;font-size:1.18rem}
+    .logo-sub{color:var(--white-dim);font-size:.62rem;letter-spacing:.07em}
+    .header-nav{display:flex;align-items:center;flex-wrap:wrap;gap:4px;list-style:none}
+    .header-nav a{display:block;padding:24px 13px;color:var(--gold-light);text-decoration:none;font-size:.76rem;font-weight:700}
+    .header-nav a:hover{color:#fff}
+    .hero{min-height:660px;position:relative;display:grid;place-items:center;overflow:hidden;background:var(--green-deep);isolation:isolate}
+    .hero-bg{position:absolute;inset:0;z-index:-2;background:linear-gradient(180deg,#0d1f2359,#0d1f238c 55%,var(--green-deep)),url("images/hero-background.jpg") center/cover no-repeat}
+    .hero-content{max-width:850px;padding:80px 24px;text-align:center;color:#fff}
+    .hero-eyebrow{margin-bottom:20px;color:var(--gold-light);font-size:.72rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase}
+    .hero-title{margin-bottom:10px;font-family:"Uncial Antiqua",serif;font-size:clamp(3rem,8vw,6.2rem);font-weight:400;line-height:1.15}
+    .hero-subtitle{margin-bottom:20px;color:var(--gold-light);font-family:"Uncial Antiqua",serif;font-size:clamp(1rem,2.5vw,1.5rem)}
+    .hero-tagline{max-width:570px;margin:0 auto 30px;color:var(--white-dim);font-size:1.05rem}
+    .hero-cta-row{display:flex;justify-content:center;flex-wrap:wrap;gap:12px}
+    .btn{display:inline-flex;justify-content:center;align-items:center;min-height:44px;padding:10px 20px;border:1px solid var(--green-mid);border-radius:3px;background:var(--green-mid);color:#fff;text-decoration:none;font-size:.82rem;font-weight:700;cursor:pointer;transition:.2s}
+    .btn:hover{background:var(--green-deep);border-color:var(--green-deep)}
+    .btn-outline{background:transparent;border-color:#ffffff8c}.btn-outline:hover{background:#ffffff1f;border-color:#fff}
+    .info-section{display:grid;grid-template-columns:minmax(200px,.8fr) 1.6fr;align-items:center;gap:60px;padding:80px 9%;background:#f2f5f2}
+    .info-logo-side{display:flex;justify-content:center}.info-logo-side img{width:220px;height:auto}
+    .info-tagline{margin-bottom:18px;color:#244a36;font-size:clamp(1.5rem,3vw,2.2rem);font-weight:800;line-height:1.25}
+    .info-divider{width:75px;height:3px;margin-bottom:18px;background:var(--gold)}
+    .info-desc{max-width:760px;color:#46544a;line-height:1.85}
+    .section{padding:82px 7%}
+    .section-header{max-width:760px;margin:0 auto 42px;text-align:center}
+    .section-title{color:#244a36;font-size:clamp(1.8rem,4vw,2.55rem);font-weight:800;letter-spacing:-.045em;line-height:1.2}
+    .section-desc{margin-top:12px;color:var(--muted)}
+    .section-ornament{width:90px;height:2px;margin:18px auto 0;background:var(--gold)}
+    .slideshow-section{background:#fff}.slideshow-track-outer{position:relative;overflow:hidden}
+    .slideshow-track{display:flex;transition:transform .65s ease}
+    .slide{position:relative;min-width:100%;height:min(56vw,520px);min-height:280px;flex-shrink:0;background-color:var(--green-deep);background-position:center;background-size:cover}
+    .slide:after{content:"";position:absolute;inset:45% 0 0;background:linear-gradient(transparent,#0a191880)}
+    .slide-1{background-image:url("images/hobbiton.jpg")}.slide-2{background-image:url("images/rivendell.jpg")}.slide-3{background-image:url("images/portal.jpg")}.slide-4{background-image:url("images/moria.jpg")}
+    .slide-nav{position:absolute;top:50%;z-index:2;width:46px;height:46px;border:0;border-radius:50%;background:#18392ce6;color:#fff;font-size:1.35rem;cursor:pointer;transform:translateY(-50%)}
+    .slide-nav:hover{background:var(--gold-dark)}.slide-prev{left:20px}.slide-next{right:20px}
+    .slide-dots{display:flex;justify-content:center;gap:9px;padding:17px;background:var(--green-deep)}
+    .slide-dot{width:9px;height:9px;border:0;border-radius:50%;background:#ffffff59;cursor:pointer}.slide-dot.active{background:var(--gold-light);transform:scale(1.2)}
+    .todo-section,.dining-section{background:#f5f7f5}
+    .attractions-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;max-width:1250px;margin:0 auto}
+    .attraction-card,.dining-card{overflow:hidden;border:1px solid #e0e5e0;border-radius:5px;background:#fff;transition:border-color .2s,outline-color .2s}
+    .attraction-card.map-selected,.dining-card.map-selected{outline:3px solid var(--gold);outline-offset:2px;border-color:var(--gold-dark)}
+    .card-img,.dining-img{height:230px;background-color:#dfe8e0;background-position:center;background-size:cover}
+    .card-img-hobbits-tale{background-image:url("images/hobbits-tale.jpg")}.card-img-bamfurlong{background-image:url("images/bamfurlong-farm.jpg")}.card-img-gwaihir-flight{background-image:url("images/gwaihir-flight.jpg")}.card-img-stage-elron{background-image:url("images/stage-of-elron.jpg")}.card-img-journey-mordor{background-image:url("images/journey-to-mordor.jpg")}.card-img-treebeard{background-image:url("images/treebeard.jpg")}
+    .card-body{padding:22px}.card-tags{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:12px}
+    .tag,.dtag{display:inline-block;padding:5px 9px;border-radius:3px;background:#e5eee5;color:#285b38;font-size:.66rem;font-weight:700}
+    .tag-interactive,.tag-character{background:#e7edf5;color:#34577b}.tag-thrill,.tag-coaster{background:#f5e6e3;color:#9a3e30}.tag-motion{background:#eee8f5;color:#684a85}.tag-dining,.tag-show,.dtag-snack{background:#f5eddc;color:#806127}
+    .tag-thrill-level{background:#f5eddc;color:#806127;border:1px solid #e4d4ad}
+    .card-title,.dining-title{margin-bottom:8px;color:#244a36;font-size:1.08rem;font-weight:800;line-height:1.35}
+    .card-desc,.dining-desc{margin-bottom:15px;color:#515c54;font-size:.94rem}
+    .card-actions{display:flex;flex-wrap:wrap;gap:8px}
+    .dining-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;max-width:1250px;margin:0 auto}
+    .dining-img{height:180px}.dining-img-prancing-pony{background-image:url("images/prancing-pony.jpg")}.dining-img-rosies-garden{background-image:url("images/rosies-garden.jpg")}.dining-img-dwarven-delights{background-image:url("images/dwarven.jpg")}.dining-img-elven-bakery{background-image:url("images/elven_bakery.jpg")}.dining-img-heathertoes-grub{background-image:url("images/heathertoes-grub.jpg")}.dining-img-green-dragon{background-image:url("images/green-dragon.jpg")}
+    .dining-body{padding:19px}.dtag{margin-bottom:10px}.dtag-quick{background:#e7edf5;color:#34577b}.dtag-sitdown{background:#e5eee5;color:#285b38}
+    /* REALMS */
+    .realms-section {
+      background: #fff;
+    }
 
+    .realms-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      grid-template-rows: auto auto auto;
+      gap: 24px;
+      max-width: 1400px;
+      margin: 0 auto;
+    }
 
-  /* Body font */
-  body {
-      font-family: "Source Sans 3", sans-serif;
-      font-weight: 400;
-  }
+    .realm-card {
+      overflow: hidden;
+      border: 1px solid var(--border);
+      border-radius: 5px;
+      background: #fbfcfb;
+    }
 
-  /* Main headings */
-  h1, h2, h3, h4, h5, h6 {
-      font-family: "Bricolage Grotesque", sans-serif;
-      font-weight: 700;
-  }
+    /* ROW 1: Three equal columns */
+    .realm-card[data-realm="fangorn"] {
+      grid-column: 1;
+      grid-row: 1;
+    }
 
-  /* Decorative font */
-  .jim-nightshade-regular {
-      font-family: "Jim Nightshade", cursive;
-      font-weight: 400;
-      font-style: normal;
-  }
+    .realm-card[data-realm="bree"] {
+      grid-column: 2;
+      grid-row: 1;
+    }
 
-  .uncial-antiqua-regular {
-    font-family: "Uncial Antiqua", system-ui;
-    font-weight: 400;
-    font-style: normal;
-  }
+    .realm-card[data-realm="moria"] {
+      grid-column: 3;
+      grid-row: 1;
+    }
 
+    /* ROW 2: Hobbiton takes the full width */
+    .realm-card[data-realm="hobbiton"] {
+      grid-column: 1 / -1;
+      grid-row: 2;
+    }
 
-  * { margin: 0; padding: 0; box-sizing: border-box; }
-  html { scroll-behavior: smooth; }
+    /* ROW 3: Rivendell takes the full width */
+    .realm-card[data-realm="rivendell"] {
+      grid-column: 1 / -1;
+      grid-row: 3;
+    }
 
-  body {
-    background: var(--green-deep);
-    color: var(--white);
-    font-family: 'Bricolage Grotesque', sans-serif;
-    font-size: 18px;
-    line-height: 1.65;
-    overflow-x: hidden;
-  }
+    /* Gallery images */
+    .realm-gallery {
+      position: relative;
+      height: 260px;
+      overflow: hidden;
+      background: #dfe8e0;
+    }
 
-  /* ─── STICKY HEADER ────────────────────────────────── */
-  #site-header {
-    position: fixed;
-    top: 0; left: 0; right: 0;
-    z-index: 1000;
-    box-shadow: 0 4px 40px rgba(0,0,0,0.5);
-  }
+    /* Larger images for Hobbiton and Rivendell */
+    .realm-card[data-realm="hobbiton"] .realm-gallery,
+    .realm-card[data-realm="rivendell"] .realm-gallery {
+      height: 380px;
+    }
 
-  /* Upper bar */
-  .header-upper {
-    background: var(--green-deep);
-    border-bottom: 1px solid rgba(201,168,76,0.2);
-    display: flex;
-    justify-content: flex-end;
-    align-items: center;
-    padding: 0.5rem 22rem;
-    gap: 1.25rem;
-  }
-  .header-upper a, .header-upper button {
-    background: none;
-    border: none;
-    color: var(--gold);
-    cursor: pointer;
-    padding: 0.35rem;
-    border-radius: 4px;
-    display: flex;
-    align-items: center;
-    transition: color 0.2s, transform 0.2s;
-    text-decoration: none;
-  }
-  .header-upper a:hover, .header-upper button:hover {
-    color: var(--gold-light);
-    transform: scale(1.15);
-  }
-  .header-upper svg { width: 22px; height: 22px; fill: currentColor; }
+    .realm-gallery img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: opacity .25s;
+    }
 
-  .header-lower {
-      background: var(--green-mid);
-      border-bottom: 2px solid var(--gold-dark);
+    .realm-gallery .realm-prev,
+    .realm-gallery .realm-next {
+      position: absolute;
+      top: 50%;
+      display: grid;
+      place-items: center;
+      width: 38px;
+      height: 38px;
+      border: 0;
+      border-radius: 50%;
+      background: #18392ce8;
+      color: #fff;
+      font-size: 1.2rem;
+      cursor: pointer;
+      transform: translateY(-50%);
+    }
+
+    .realm-gallery .realm-prev {
+      left: 12px;
+    }
+
+    .realm-gallery .realm-next {
+      right: 12px;
+    }
+
+    .realm-gallery .realm-prev:hover,
+    .realm-gallery .realm-next:hover {
+      background: var(--gold-dark);
+    }
+
+    .realm-dots {
+      position: absolute;
+      bottom: 12px;
+      left: 0;
+      right: 0;
       display: flex;
-      align-items: center;
       justify-content: center;
-      padding: 0 2.5rem;
-      min-height: 62px;
-  }
-
-  /* Logo stacked on two lines */
-  .header-logo {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    text-decoration: none;
-    padding-right: 2rem;
-    flex-shrink: 0;
-    gap: 0.1rem;
-  }
-  .header-logo .logo-main {
-    font-family: "Jim Nightshade", cursive;
-    font-size: 1rem;
-    color: var(--gold);
-    letter-spacing: 0.06em;
-    line-height: 1.2;
-  }
-  .header-logo .logo-sub {
-    font-family: "Jim Nightshade", cursive;
-    font-size: 0.58rem;
-    color: var(--white-dim);
-    letter-spacing: 0.14em;
-    text-transform: uppercase;
-  }
-
-  .header-divider {
-    width: 1px;
-    height: 36px;
-    background: rgba(201,168,76,0.35);
-    margin-right: 1.5rem;
-    flex-shrink: 0;
-  }
-
-  .header-nav { display: flex; align-items: center; list-style: none; }
-  .header-nav a {
-    display: block;
-    font-family: 'Cinzel', serif;
-    font-size: 0.68rem;
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
-    color: var(--white);
-    text-decoration: none;
-    padding: 1.2rem 1rem;
-    position: relative;
-    transition: color 0.2s;
-  }
-  .header-nav a::after {
-    content: '';
-    position: absolute;
-    bottom: 0; left: 50%; right: 50%;
-    height: 2px;
-    background: var(--gold);
-    transition: left 0.25s, right 0.25s;
-  }
-  .header-nav a:hover { color: var(--gold-light); }
-  .header-nav a:hover::after { left: 0.7rem; right: 0.7rem; }
-
-  /* ─── HERO - centered layout ───────────────────────── */
-  .hero {
-    height: 100vh;
-    min-height: 600px;
-    position: relative;
-    overflow: hidden;
-    padding-top: calc(37px + 62px);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-  }
-
-  /*
-    HERO BACKGROUND IMAGE
-    Replace 'hero-background.jpg' with your image filename.
-    The dark overlay on top ensures text stays readable.
-  */
-  .hero-bg {
-    position: absolute;
-    inset: 0;
-    background:
-      linear-gradient(to bottom, rgba(13,31,15,0.4) 0%, rgba(13,31,15,0.65) 60%, var(--green-deep) 100%),
-      url('images/hero-background.jpg') center/cover no-repeat;
-    background-color: var(--green-mid); /* fallback color if image not yet added */
-  }
-
-  .hero-content {
-    position: relative;
-    z-index: 2;
-    text-align: center;
-    max-width: 780px;
-    padding: 0 2rem;
-  }
-
-  .hero-eyebrow {
-    font-family: 'Cinzel', serif;
-    font-size: 0.68rem;
-    letter-spacing: 0.35em;
-    text-transform: uppercase;
-    color: var(--gold);
-    margin-bottom: 1.2rem;
-    opacity: 0.85;
-  }
-
-  .hero-title {
-    font-family: "Jim Nightshade", cursive;
-    font-size: clamp(2.8rem, 6vw, 5.5rem);
-    color: var(--white);
-    line-height: 1.1;
-    text-shadow: 0 4px 40px rgba(0,0,0,0.7);
-    margin-bottom: 0.5rem;
-  }
-
-  .hero-subtitle {
-    font-family: 'Cinzel', serif;
-    font-size: clamp(0.9rem, 1.8vw, 1.35rem);
-    color: var(--gold-light);
-    letter-spacing: 0.06em;
-    margin-bottom: 1.8rem;
-  }
-
-  .hero-tagline {
-    font-size: 1.05rem;
-    color: var(--white-dim);
-    font-style: italic;
-    font-weight: 300;
-    max-width: 480px;
-    margin: 0 auto 2.5rem;
-  }
-
-  .hero-cta-row {
-    display: flex;
-    gap: 1rem;
-    justify-content: center;
-    flex-wrap: wrap;
-  }
-
-  .hero-fade {
-    position: absolute;
-    bottom: 0; left: 0; right: 0;
-    height: 220px;
-    background: linear-gradient(to bottom, transparent 0%, var(--green-deep) 100%);
-    z-index: 3;
-  }
-
-  /* ─── INFO SECTION ─────────────────────────────────── */
-  .info-section {
-    background: var(--green-deep);
-    padding: 5rem 6rem 6rem;
-    display: grid;
-    grid-template-columns: 1fr 1.6fr;
-    gap: 5rem;
-    align-items: center;
-  }
-
-  .info-logo-side {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-  }
-
-
-  .info-emblem-placeholder {
-    width: 220px;
-    height: 220px;
-    background: var(--green-mid);
-    border: 1px solid rgba(201,168,76,0.2);
-    border-radius: 8px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    color: var(--white-faint);
-    font-family: 'Cinzel', serif;
-    font-size: 0.72rem;
-    letter-spacing: 0.1em;
-    text-align: center;
-    padding: 1rem;
-  }
-
-  .info-tagline {
-    font-family: 'Cinzel Decorative', serif;
-    font-size: clamp(1.3rem, 2.2vw, 2rem);
-    color: var(--gold);
-    font-weight: 700;
-    line-height: 1.35;
-    margin-bottom: 1.4rem;
-  }
-
-  .info-divider {
-    width: 80px;
-    height: 2px;
-    background: linear-gradient(to right, var(--gold), transparent);
-    margin: 1.2rem 0 1.4rem;
-  }
-
-  .info-desc {
-    font-size: 1.1rem;
-    color: var(--white-dim);
-    line-height: 1.8;
-    font-weight: 300;
-  }
-
-  /* ─── SLIDESHOW ────────────────────────────────────── */
-  .slideshow-section {
-    background: #f5f2ea;
-    overflow: hidden;
-  }
-
-  .slideshow-track-outer {
-    position: relative;
-    width: 100%;
-    overflow: hidden;
-  }
-
-  .slideshow-track {
-    display: flex;
-    transition: transform 0.7s cubic-bezier(0.77, 0, 0.175, 1);
-  }
-
-  .slide {
-    min-width: 100%;
-    height: 520px;
-    position: relative;
-    flex-shrink: 0;
-    background-color: var(--green-deep);
-  }
-
-  .slide-1 { background-image: url('images/hobbiton.jpg');  background-size: cover; background-position: center; }
-  .slide-2 { background-image: url('images/rivendell.jpg'); background-size: cover; background-position: center; }
-  .slide-3 { background-image: url('images/portal.jpg');     background-size: cover; background-position: center; }
-  .slide-4 { background-image: url('images/moria.jpg');    background-size: cover; background-position: center; }
-
-  .slide::before {
-    content: '';
-    position: absolute;
-    inset: 0;
-    background: linear-gradient(to bottom, transparent 30%, rgba(13,31,15,0.85) 100%);
-    z-index: 1;
-  }
-
-  .slide-nav {
-    position: absolute;
-    top: 50%; transform: translateY(-50%);
-    z-index: 10;
-    background: rgba(13,31,15,0.7);
-    border: 1px solid var(--gold-dark);
-    color: var(--gold);
-    width: 52px; height: 52px;
-    border-radius: 50%;
-    display: flex; align-items: center; justify-content: center;
-    cursor: pointer;
-    font-size: 1.4rem;
-    transition: background 0.2s, color 0.2s, transform 0.2s;
-    backdrop-filter: blur(6px);
-  }
-  .slide-nav:hover {
-    background: rgba(201,168,76,0.2);
-    color: var(--gold-light);
-    transform: translateY(-50%) scale(1.1);
-  }
-  .slide-prev { left: 2rem; }
-  .slide-next { right: 2rem; }
-
-  .slide-dots {
-    display: flex;
-    justify-content: center;
-    gap: 0.6rem;
-    padding: 1.2rem 0;
-    background: var(--green-mid);
-  }
-  .slide-dot {
-    width: 8px; height: 8px;
-    border-radius: 50%;
-    background: rgba(201,168,76,0.3);
-    border: none; cursor: pointer;
-    transition: background 0.2s, transform 0.2s;
-  }
-  .slide-dot.active { background: var(--gold); transform: scale(1.3); }
-
-  /* ─── VIDEO ─────────────────────────────────────────── */
-  .video-section {
-    background: white;
-    padding: 5rem 6rem;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-  }
-
-  .video-label {
-    font-family: 'Cinzel', serif;
-    font-size: 0.68rem;
-    letter-spacing: 0.28em;
-    text-transform: uppercase;
-    color: var(--gold);
-    margin-bottom: 1.5rem;
-  }
-
-  .video-frame-wrap {
-    width: 100%;
-    max-width: 900px;
-    aspect-ratio: 16/9;
-    border-radius: 6px;
-    overflow: hidden;
-    border: 1px solid rgba(201,168,76,0.25);
-    box-shadow: 0 30px 60px rgba(0,0,0,0.4);
-    background: #000;
-    position: relative;
-  }
-
-  .video-placeholder {
-    position: absolute;
-    inset: 0;
-    background: var(--green-mid);
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    gap: 1rem;
-    color: var(--gold);
-  }
-
-  .play-btn {
-    width: 72px; height: 72px;
-    border: 2px solid var(--gold);
-    border-radius: 50%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 1.8rem;
-    cursor: pointer;
-    transition: background 0.2s;
-  }
-  .play-btn:hover { background: rgba(201,168,76,0.15); }
-
-  .video-caption {
-    font-family: 'Cinzel', serif;
-    font-size: 0.72rem;
-    letter-spacing: 0.18em;
-    text-transform: uppercase;
-    opacity: 0.65;
-  }
-
-  /* ─── SHARED SECTION STYLES ────────────────────────── */
-  .section-header { text-align: center; margin-bottom: 1rem; }
-
-  .section-title {
-    font-family: 'Cinzel Decorative', serif;
-    font-size: clamp(1.5rem, 3vw, 2.3rem);
-    color: var(--gold);
-    font-weight: 700;
-    line-height: 1.25;
-  }
-
-  .section-ornament {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 1rem;
-    margin: 1rem auto 1.2rem;
-    max-width: 300px;
-  }
-  .section-ornament::before {
-    content: ''; flex: 1; height: 1px;
-    background: linear-gradient(to right, transparent, var(--gold-dark));
-  }
-  .section-ornament::after {
-    content: ''; flex: 1; height: 1px;
-    background: linear-gradient(to left, transparent, var(--gold-dark));
-  }
-  .ornament-diamond {
-    width: 8px; height: 8px;
-    background: var(--gold);
-    transform: rotate(45deg);
-    flex-shrink: 0;
-  }
-
-  .section-desc {
-    text-align: center;
-    color: var(--white-dim);
-    font-size: 1.05rem;
-    max-width: 560px;
-    margin: 0 auto 3rem;
-    font-style: italic;
-  }
-
-  /* ─── ATTRACTIONS ──────────────────────────────────── */
-  .todo-section {
-    background-color: white;
-    padding: 6rem 5rem;
-  }
-
-  .attractions-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 2rem;
-    max-width: 1100px;
-    margin: 0 auto;
-  }
-
-  .attraction-card {
-    background: var(--green-mid);
-    border: 1px solid rgba(201,168,76,0.15);
-    border-radius: 10px;
-    overflow: hidden;
-    transition: transform 0.3s, box-shadow 0.3s, border-color 0.3s;
-    cursor: pointer;
-  }
-
-  .card-img {
-    width: 100%;
-    height: 200px;
-    background-color: var(--green-deep);
-    background-size: cover;
-    background-position: center;
-  }
-  .card-img-hobbits-tale    { background-image: url('images/hobbits-tale.jpg'); }
-  .card-img-bamfurlong      { background-image: url('images/bamfurlong-farm.jpg'); }
-  .card-img-gwaihir-flight  { background-image: url('images/gwaihir-flight.jpg'); }
-  .card-img-stage-elron     { background-image: url('images/stage-of-elron.jpg'); }
-  .card-img-journey-mordor  { background-image: url('images/journey-to-mordor.jpg'); }
-  .card-img-treebeard       { background-image: url('images/treebeard.jpg'); }
-
-  .card-body { padding: 1.4rem 1.6rem 1.8rem; }
-
-  .card-tags { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 0.8rem; }
-
-  .tag {
-    font-family: 'Cinzel', serif;
-    font-size: 0.56rem;
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
-    padding: 0.22rem 0.6rem;
-    border-radius: 2px;
-    border: 1px solid;
-  }
-
-  .card-title {
-    font-family: 'Cinzel', serif;
-    font-size: 1rem;
-    font-weight: 700;
-    color: var(--white);
-    margin-bottom: 0.6rem;
-    letter-spacing: 0.02em;
-  }
-
-  .card-desc {
-    font-size: 0.95rem;
-    color: var(--white-dim);
-    line-height: 1.65;
-    margin-bottom: 1.2rem;
-  }
-
-  .btn-learn {
-    display: inline-block;
-    font-family: 'Cinzel', serif;
-    font-size: 0.62rem;
-    letter-spacing: 0.18em;
-    text-transform: uppercase;
-    color: var(--gold);
-    border: 1px solid var(--gold-dark);
-    padding: 0.55rem 1.4rem;
-    border-radius: 2px;
-    text-decoration: none;
-    cursor: pointer;
-    background: none;
-    transition: background 0.2s, color 0.2s;
-  }
-  .btn-learn:hover { background: var(--gold); color: var(--green-deep); }
-
-  /* ─── DINING ────────────────────────────────────────── */
-  .dining-section {
-    background: white;
-    padding: 6rem 5rem;
-  }
-
-  .dining-section .section-title { color: var(--gold-light); }
-
-  .dining-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 1.5rem;
-    max-width: 1100px;
-    margin: 0 auto;
-  }
-
-  .dining-card {
-    background: var(--green-deep);
-    border: 1px solid rgba(201,168,76,0.18);
-    border-radius: 8px;
-    overflow: hidden;
-    transition: transform 0.3s, box-shadow 0.3s;
-    cursor: pointer;
-  }
-
-  .dining-img {
-    width: 100%;
-    height: 140px;
-    background-color: var(--green-mid); /* fallback */
-    background-size: cover;
-    background-position: center;
-  }
-  .dining-img-prancing-pony    { background-image: url('images/prancing-pony.jpg'); }
-  .dining-img-rosies-garden    { background-image: url('images/rosies-garden.jpg'); }
-  .dining-img-dwarven-delights { background-image: url('images/dwarven.jpg'); }
-  .dining-img-elven-bakery     { background-image: url('images/elven_bakery.jpg'); }
-  .dining-img-heathertoes-grub { background-image: url('images/heathertoes-grub.jpg'); }
-  .dining-img-green-dragon { background-image: url('images/green-dragon.jpg'); }
-
-  .dining-body { padding: 1rem 1.1rem 1.3rem; }
-
-  .dtag {
-    display: inline-block;
-    font-family: 'Cinzel', serif;
-    font-size: 0.52rem;
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
-    padding: 0.2rem 0.55rem;
-    border-radius: 2px;
-    border: 1px solid;
-    margin-bottom: 0.65rem;
-  }
-
-  .dining-title {
-    font-family: 'Cinzel', serif;
-    font-size: 0.88rem;
-    font-weight: 700;
-    color: var(--white);
-    margin-bottom: 0.45rem;
-  }
-
-  .dining-desc {
-    font-size: 0.85rem;
-    color: var(--white-dim);
-    line-height: 1.6;
-    margin-bottom: 0.9rem;
-  }
-
-  footer {
-    background: var(--green-deep);
-    border-top: 2px solid var(--gold-dark);
-    padding: 3rem 5rem;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 1.2rem;
-    text-align: center;
-  }
-
-  .footer-ornament {
-    font-family: 'Cinzel', serif;
-    font-size: 0.62rem;
-    letter-spacing: 0.3em;
-    text-transform: uppercase;
-    color: var(--gold);
-    opacity: 0.6;
-  }
-
-  .footer-logo {
-    font-family: 'Cinzel Decorative', serif;
-    font-size: 1.15rem;
-    color: var(--gold);
-    letter-spacing: 0.08em;
-  }
-
-  .footer-links { display: flex; gap: 2rem; list-style: none; }
-  .footer-links a {
-    font-family: 'Cinzel', serif;
-    font-size: 0.62rem;
-    letter-spacing: 0.15em;
-    text-transform: uppercase;
-    color: rgba(201,168,76,0.55);
-    text-decoration: none;
-    transition: color 0.2s;
-  }
-  .footer-links a:hover { color: var(--gold); }
-
-  .footer-copy {
-    font-size: 0.8rem;
-    color: var(--white-faint);
-    font-style: italic;
-  }
-
-/* ==================================================
-   MIDDLE EARTH REDESIGN
-   Universal-inspired visual direction
-   ================================================== */
-
-:root {
-    --green-deep: #18392c;
-    --green-mid: #28543f;
-    --green-light: #e9eee9;
-    --gold: #c4a45a;
-    --gold-light: #d8bd7b;
-    --gold-dark: #92753c;
-    --white: #ffffff;
-    --white-dim: #e2e8e3;
-    --white-faint: #b9c4bb;
-
-    --page-background: #ffffff;
-    --text-dark: #202923;
-    --border-color: #d9dfda;
-}
-
-* {
-    box-shadow: none !important;
-    text-shadow: none !important;
-}
-
-body {
-    font-family: 'Inter', Arial, sans-serif;
-    background: var(--page-background);
-    color: var(--text-dark);
-    font-size: 16px;
-    line-height: 1.6;
-}
-
-/* HEADER */
-
-#site-header {
-    box-shadow: none !important;
-}
-
-.header-upper {
-    background: var(--green-deep);
-    border: none;
-    padding: 8px 5%;
-}
-
-.header-lower {
-    background: var(--green-deep);
-    border-bottom: 1px solid #dddddd;
-    padding: 0 5%;
-    min-height: 76px;
-}
-
-.header-logo .logo-main {
-    font-family: 'Inter', Arial, sans-serif;
-    font-size: 1.2rem;
-    font-weight: 800;
-    color: var(--gold-light);
-    letter-spacing: -0.04em;
-}
-
-.header-logo .logo-sub {
-    font-family: 'Inter', Arial, sans-serif;
-    font-size: 0.65rem;
-    color: var(--gold-light);
-    letter-spacing: 0.06em;
-}
-
-.header-nav a {
-    font-family: 'Inter', Arial, sans-serif;
-    font-size: 0.78rem;
-    font-weight: 700;
-    letter-spacing: 0.02em;
-    color: var(--gold-light);
-    padding: 1.5rem 1rem;
-}
-
-/* HERO */
-
-.hero {
-    min-height: 680px;
-}
-
-.hero-title {
-    font-family: "Jim Nightshade", cursive;
-    font-weight: 800;
-    font-size: clamp(3rem, 7vw, 6rem);
-    letter-spacing: -0.05em;
-}
-
-.hero-subtitle {
-    font-family: "Jim Nightshade", cursive;
-    font-weight: 600;
-    color: var(--gold-light);
-}
-
-.hero-eyebrow {
-    font-family: 'Inter', Arial, sans-serif;
-    letter-spacing: 0.12em;
-    font-weight: 700;
-}
-
-.hero-tagline {
-    font-style: normal;
-    font-weight: 400;
-}
-
-/* INFORMATION */
-
-.info-section {
-    background: #f3f5f3;
-    color: var(--text-dark);
-    padding: 5rem 8%;
-}
-
-.info-tagline {
-    font-family: 'Inter', Arial, sans-serif;
-    color: #244a36;
-    font-weight: 800;
-    letter-spacing: -0.035em;
-}
-
-.info-desc {
-    color: #46544a;
-    font-weight: 400;
-}
-
-/* SLIDESHOW */
-
-.slideshow-section {
-    background: #ffffff !important;
-}
-
-.slide-dots {
-    background: #244a36;
-}
-
-.slide-nav {
-    background: #244a36;
-    border: none;
-    border-radius: 50%;
-}
-
-/* SECTION HEADINGS */
-
-.section-title {
-    font-family: 'Inter', Arial, sans-serif;
-    font-weight: 800;
-    color: #244a36;
-    letter-spacing: -0.04em;
-}
-
-.section-desc {
-    font-style: normal;
-    color: #626d65;
-}
-
-/* ATTRACTIONS */
-
-.todo-section,
-.dining-section {
-    background: #f5f6f5;
-    padding: 5rem 7%;
-}
-
-.attractions-grid {
-    max-width: 1250px;
-    gap: 1.5rem;
-}
-
-.attraction-card,
-.dining-card {
-    background: #ffffff;
-    border: 1px solid #e0e4e0;
-    border-radius: 4px;
-    transition: border-color 0.2s;
-}
-
-.attraction-card:hover,
-.dining-card:hover {
-    transform: none;
-    border-color: #9aaa9e;
-}
-
-.card-img {
-    height: 240px;
-}
-
-.card-body {
-    padding: 1.5rem;
-}
-
-.card-title,
-.dining-title {
-    font-family: 'Inter', Arial, sans-serif;
-    color: #244a36;
-    font-weight: 800;
-    letter-spacing: -0.02em;
-}
-
-.card-desc,
-.dining-desc {
-    color: #515c54;
-    font-weight: 400;
-}
-
-/* TAGS */
-
-.card-tags {
-    gap: 0.5rem;
-}
-
-.tag,
-.dtag {
-    font-family: 'Inter', Arial, sans-serif;
-    font-size: 0.65rem;
-    font-weight: 700;
-    letter-spacing: 0.025em;
-    padding: 0.3rem 0.65rem;
-    border-radius: 3px;
-    border: none;
-}
-
-.tag-family,
-.tag-kids {
-    background: #e5eee5;
-    color: #285b38;
-}
-
-.tag-interactive,
-.tag-character {
-    background: #e7edf5;
-    color: #34577b;
-}
-
-.tag-thrill,
-.tag-coaster {
-    background: #f5e6e3;
-    color: #9a3e30;
-}
-
-.tag-motion {
-    background: #eee8f5;
-    color: #684a85;
-}
-
-.tag-dining,
-.tag-show {
-    background: #f5eddc;
-    color: #806127;
-}
-
-.dtag-sitdown {
-    background: #e5eee5;
-    color: #285b38;
-}
-
-.dtag-quick {
-    background: #e7edf5;
-    color: #34577b;
-}
-
-.dtag-snack {
-    background: #f5eddc;
-    color: #806127;
-}
-
-/* BUTTONS */
-
-.btn-learn {
-    font-family: 'Inter', Arial, sans-serif;
-    font-weight: 700;
-    letter-spacing: 0;
-    text-transform: none;
-    border-radius: 3px;
-    background: #28543f;
-    color: #ffffff;
-    border: 1px solid #28543f;
-    padding: 0.7rem 1.4rem;
-}
-
-.btn-learn:hover {
-    background: #18392c;
-    color: #ffffff;
-}
-
-/* DINING */
-
-.dining-section .section-title {
-    color: #244a36;
-}
-
-.dining-grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 1.5rem;
-}
-
-.dining-img {
-    height: 190px;
-}
-
-.dining-body {
-    padding: 1.3rem;
-}
-
-/* VIDEO SECTION */
-
-.video-section {
-    background: #ffffff;
-    padding: 5rem 7%;
-}
-
-.video-section .section-header {
-    margin-bottom: 3rem;
-}
-
-.video-grid {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 1.5rem;
-    max-width: 1250px;
-    margin: auto;
-}
-
-.video-card {
-    background: #ffffff;
-    border: 1px solid #dce2dd;
-    border-radius: 4px;
-    overflow: hidden;
-}
-
-.video-placeholder {
-    aspect-ratio: 16 / 9;
-    background: #203e30;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-}
-
-.video-play {
-    width: 64px;
-    height: 64px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    color: #ffffff;
-    border: 2px solid #ffffff;
-    border-radius: 50%;
-    font-size: 1.4rem;
-}
-
-.video-card-content {
-    padding: 1.25rem;
-}
-
-.video-card-content h3 {
-    font-family: 'Inter', Arial, sans-serif;
-    color: #244a36;
-    font-size: 1.1rem;
-    font-weight: 800;
-}
-
-.video-card-content p {
-    color: #657067;
-}
-
-.video-source {
-    font-size: 0.8rem;
-    color: #66736a;
-    margin-top: 0.75rem;
-}
-
-/* FOOTER */
-
-footer {
-    background: #173729;
-    border: none;
-}
-
-.footer-logo {
-    font-family: 'Inter', Arial, sans-serif;
-    font-weight: 800;
-}
-
-.footer-links a {
-    font-family: 'Inter', Arial, sans-serif;
-}
-
-/* RESPONSIVE */
-
-@media (max-width: 850px) {
-    .header-lower {
-        padding: 0 1rem;
-        flex-wrap: wrap;
+      gap: 7px;
     }
 
-    .header-nav {
-        flex-wrap: wrap;
+    .realm-dot {
+      width: 8px;
+      height: 8px;
+      padding: 0;
+      border: 1px solid #fff;
+      border-radius: 50%;
+      background: #ffffff80;
+      cursor: pointer;
     }
 
-    .info-section {
+    .realm-dot.active {
+      background: var(--gold-light);
+      transform: scale(1.25);
+    }
+
+    .realm-content {
+      padding: 22px;
+    }
+
+    /* More spacious content for the two featured regions */
+    .realm-card[data-realm="hobbiton"] .realm-content,
+    .realm-card[data-realm="rivendell"] .realm-content {
+      padding: 30px;
+    }
+
+    .realm-kicker {
+      margin-bottom: 5px;
+      color: var(--gold-dark);
+      font-size: .68rem;
+      font-weight: 800;
+      letter-spacing: .13em;
+      text-transform: uppercase;
+    }
+
+    .realm-title {
+      margin-bottom: 8px;
+      color: #244a36;
+      font-family: "Uncial Antiqua", serif;
+      font-size: 1.45rem;
+      font-weight: 400;
+    }
+
+    .realm-card[data-realm="hobbiton"] .realm-gallery,
+    .realm-card[data-realm="rivendell"] .realm-gallery {
+        height: 500px;
+    }
+
+    .realm-description {
+      min-height: 54px;
+      margin-bottom: 17px;
+      color: #515c54;
+      font-size: .9rem;
+    }
+
+    .realm-links-heading {
+      margin: 14px 0 7px;
+      color: #244a36;
+      font-size: .78rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: .06em;
+    }
+
+    .realm-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+    }
+
+    .realm-link {
+      display: inline-block;
+      padding: 6px 10px;
+      border: 1px solid #d9e3d9;
+      border-radius: 3px;
+      background: #eef3ee;
+      color: #28543f;
+      text-decoration: none;
+      font-size: .75rem;
+      font-weight: 700;
+    }
+
+    .realm-link:hover {
+      border-color: var(--gold);
+      background: #f5eddc;
+      color: #735a2a;
+    }
+    /* MAP */
+    .map-section{background:#fff}
+    .map-layout{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(260px,.75fr);gap:26px;max-width:1350px;margin:0 auto;align-items:start}
+    .map-frame{position:relative;overflow:hidden;min-height:520px;aspect-ratio:1.35/1;border:1px solid #d5ddd5;border-radius:5px;background:#e8eee6;isolation:isolate}
+    .park-map-art{position:absolute;inset:0;z-index:-1;width:100%;height:100%;object-fit:cover;object-position:center}
+    .map-fallback{position:absolute;inset:0;z-index:-2;display:grid;place-items:center;padding:25px;color:#536b59;text-align:center;background:linear-gradient(135deg,#e9efdf,#d8e5d5)}
+    .map-fallback strong{display:block;font-size:1.2rem}
+    .map-marker{position:absolute;z-index:2;display:grid;place-items:center;width:38px;height:38px;padding:0;border:3px solid #fff;border-radius:50% 50% 50% 8px;background:var(--green-mid);color:#fff;box-shadow:0 2px 8px #0000004d;font-size:.75rem;font-weight:800;cursor:pointer;transform:translate(-50%,-100%) rotate(-45deg);transition:transform .15s,background .15s}
+    .map-marker span{transform:rotate(45deg)}.map-marker:hover,.map-marker.active{z-index:5;background:#a13d32;transform:translate(-50%,-100%) rotate(-45deg) scale(1.16)}
+    .map-marker:focus-visible{outline:3px solid var(--gold);outline-offset:4px}.map-marker.dining-marker{background:#806127}
+    .marker-hobbiton{left:27%;top:27%}.marker-farm{left:43%;top:31%}.marker-gwaihir{left:45%;top:62%}.marker-stage{left:43%;top:76%}.marker-mordor{left:61%;top:51%}.marker-treebeard{left:60%;top:26%}.marker-pony{left:38%;top:57%}.marker-heathertoes{left:45%;top:46%}.marker-rosie{left:38%;top:26%}.marker-dragon{left:27%;top:41%}.marker-dwarven{left:58%;top:40%}.marker-bakery{left:55%;top:63%}
+    .map-side-panel{padding:23px;border:1px solid var(--border);border-radius:5px;background:#fbfcfb}
+    .map-side-panel h3{margin-bottom:8px;color:#244a36;font-size:1.15rem}.map-instructions{margin-bottom:18px;color:var(--muted);font-size:.88rem}
+    .map-legend{display:flex;flex-wrap:wrap;gap:13px;margin-bottom:20px;padding-bottom:17px;border-bottom:1px solid var(--border);color:#4e5b51;font-size:.8rem}
+    .legend-item{display:inline-flex;align-items:center;gap:7px}.legend-dot{width:11px;height:11px;border-radius:50%;background:var(--green-mid)}.legend-dot.dining{background:#806127}
+    .map-selection{min-height:120px;margin-bottom:18px;padding:13px;border-left:3px solid var(--gold);background:#f1f5f1}
+    .map-selection strong{display:block;margin-bottom:4px;color:#244a36}.map-selection>span{color:#59665c;font-size:.86rem}
+    .map-thrill{margin-top:12px;margin-bottom:15px}.map-thrill-label{display:block;margin-bottom:7px;color:#244a36;font-size:.8rem;font-weight:800}
+    .map-thrill-bars{display:flex;gap:5px}.map-thrill-bars span{width:30px;height:7px;border-radius:3px;background:#dce4dc}.map-thrill-bars span.filled{background:var(--gold)}
+    .map-selection-image{display:block;width:100%;height:165px;margin-top:15px;border:1px solid var(--border);border-radius:4px;object-fit:cover}
+    .map-list-heading{margin:18px 0 8px;color:#244a36;font-size:.9rem;font-weight:800}
+    .map-location-list{display:grid;grid-template-columns:1fr;gap:5px;max-height:280px;overflow-y:auto}
+    .map-list-button{width:100%;padding:8px 10px;border:1px solid transparent;border-radius:3px;background:transparent;color:#46544a;text-align:left;font-size:.84rem;cursor:pointer}
+    .map-list-button:hover,.map-list-button.active{border-color:#d5dfd5;background:#edf3ed;color:#18392c}
+    .list-number{display:inline-grid;place-items:center;width:22px;height:22px;margin-right:8px;border-radius:50%;background:var(--green-mid);color:#fff;font-size:.7rem;font-weight:800}
+    .dining-list .list-number{background:#806127}.map-reset{width:100%;margin-top:15px;background:#fff;color:var(--green-mid)}.map-reset:hover{color:#fff}
+    footer{display:flex;flex-direction:column;align-items:center;gap:13px;padding:45px 20px;background:#173729;color:#fff;text-align:center}
+    .footer-ornament,.footer-logo{color:var(--gold-light);font-family:"Uncial Antiqua",serif}.footer-logo{font-size:1.05rem}
+    .footer-links{display:flex;flex-wrap:wrap;justify-content:center;gap:22px;list-style:none}.footer-links a{color:var(--white-dim);font-size:.76rem;text-decoration:none}.footer-links a:hover{color:var(--gold-light)}
+    .footer-copy{color:#ffffff8c;font-size:.8rem}
+    @media(max-width:900px) {
+      /* Keep the three smaller regions in one row */
+      .realms-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+
+      .realm-card[data-realm="fangorn"] {
+        grid-column: 1;
+        grid-row: 1;
+      }
+
+      .realm-card[data-realm="bree"] {
+        grid-column: 2;
+        grid-row: 1;
+      }
+
+      .realm-card[data-realm="moria"] {
+        grid-column: 3;
+        grid-row: 1;
+      }
+
+      .realm-card[data-realm="hobbiton"] .realm-gallery,
+      .realm-card[data-realm="rivendell"] .realm-gallery {
+          height: 300px;
+      }
+    }
+
+    @media(max-width:650px) {
+      .realms-grid {
         grid-template-columns: 1fr;
-        gap: 2rem;
-        padding: 3rem 1.5rem;
-    }
+      }
 
-    .attractions-grid,
-    .dining-grid,
-    .video-grid {
-        grid-template-columns: 1fr;
-    }
+      .realm-card[data-realm="fangorn"],
+      .realm-card[data-realm="bree"],
+      .realm-card[data-realm="moria"],
+      .realm-card[data-realm="hobbiton"],
+      .realm-card[data-realm="rivendell"] {
+        grid-column: 1;
+        grid-row: auto;
+      }
 
-    .todo-section,
-    .dining-section,
-    .video-section {
-        padding: 3rem 1.25rem;
+      .realm-gallery,
+      .realm-card[data-realm="hobbiton"] .realm-gallery,
+      .realm-card[data-realm="rivendell"] .realm-gallery {
+        height: 220px;
+      }
     }
-
-    .hero {
-        min-height: 600px;
-    }
-
-    .header-upper {
-        padding: 0.5rem 1rem;
-    }
-}
-
-@media (max-width: 500px) {
-    .header-nav a {
-        padding: 0.7rem 0.5rem;
-        font-size: 0.68rem;
-    }
-
-    .hero-title {
-        font-size: 3rem;
-    }
-}
-
-</style>
+  </style>
 </head>
 <body>
-
-<header id="site-header">
-
-  <div class="header-upper">
-    <a href="https://github.com/DmSka" target="_blank" rel="noopener" aria-label="GitHub">
-      <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-        <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/>
-      </svg>
-    </a>
-    <a href="https://youtube.com/@pizzacaptain583" target="_blank" rel="noopener" aria-label="YouTube">
-      <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-        <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
-      </svg>
-    </a>
-  </div>
-
-  <div class="header-lower">
-    <a href="#home" class="header-logo">
-      <span class="logo-main" style="font-family: 'Uncial Antiqua', system-ui;">Middle Earth</span>
-      <span class="logo-sub" style="font-family: 'Uncial Antiqua', system-ui;">The Land of Lord of the Rings</span>
-    </a>
-    <nav aria-label="Main navigation">
-      <ul class="header-nav">
-        <li><a href="#attractions">Attractions</a></li>
-        <li><a href="#dining">Dining</a></li>
-        <li><a href="#videos">Videos</a></li>
-        <li><a href="#map">Map</a></li>
-      </ul>
-    </nav>
-  </div>
-
-</header>
-
-<!-- ── MAIN ───────────────────────────────────────── -->
-<main>
-<section id="home">
-
-  <!-- HERO - content is centered on the page -->
-  <div class="hero">
-    <div class="hero-bg">
-        
+  <header id="site-header">
+    <div class="header-upper">
+      <a href="https://github.com/DmSka" target="_blank" rel="noopener" aria-label="GitHub">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+      </a>
+      <a href="https://youtube.com/@pizzacaptain583" target="_blank" rel="noopener" aria-label="YouTube">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+      </a>
     </div>
-
-    <div class="hero-content">
-      <h1 class="hero-title" style="font-family: 'Uncial Antiqua', system-ui;">Middle Earth</h1>
-      <p class="hero-subtitle" style="font-family: 'Uncial Antiqua', system-ui;">The Land of Lord of the Rings</p>
-      <div class="hero-cta-row">
-        <a href="#attractions" class="btn-learn" style="padding:0.75rem 2rem;font-size:0.7rem;">Explore Now</a>
-        <a href="#map" class="btn-learn" style="padding:0.75rem 2rem;font-size:0.7rem;border-color:rgba(245,242,234,0.25);color:var(--white);">View Map</a>
-      </div>
+    <div class="header-lower">
+      <a href="#home" class="header-logo"><span class="logo-main">Middle-earth</span><span class="logo-sub">The Land of The Lord of the Rings</span></a>
+      <nav aria-label="Main navigation"><ul class="header-nav">
+        <li><a href="#realms">Explore the Realms</a></li><li><a href="#attractions">Attractions</a></li><li><a href="#dining">Dining</a></li><li><a href="#map">Park Map</a></li>
+      </ul></nav>
     </div>
+  </header>
 
-    <div class="hero-fade"></div>
-  </div>
-
-  <!-- INFO SECTION -->
-  <section class="info-section">
-    <div class="info-logo-side fade-in">
-      <img src="images/lord-rings-png-logo-16.png" alt="Middle Earth emblem" style="width:220px;height:auto;">
-    </div>
-    <div class="info-text-side">
-      <p class="info-tagline fade-in stagger-1" style="font-family: 'Uncial Antiqua', system-ui;">From the Quaint Hobbiton<br>to the Elegant Rivendell</p>
-      <div class="info-divider"></div>
-      <p class="info-desc fade-in stagger-2">Middle Earth offers a glimpse into the magical world of Tolkien's creation. Travel through 4 distinct regions, each with attractions, character meets, and unique world class attractions.</p>
-    </div>
-  </section>
-
-  <!-- SLIDESHOW
-       Add your images in the same folder as this HTML file.
-       Name them: slide-hobbiton.jpg / slide-rivendell.jpg / slide-rohan.jpg / slide-mordor.jpg -->
-  <section class="slideshow-section" style="background-color: white;">
-    <div class="slideshow-track-outer">
-      <div class="slideshow-track" id="slideTrack">
-
-        <div class="slide slide-1">
-
+  <main>
+    <section id="home">
+      <div class="hero"><div class="hero-bg"></div><div class="hero-content">
+        <p class="hero-eyebrow">A journey beyond the Shire</p><h1 class="hero-title">Middle-earth</h1>
+        <p class="hero-subtitle">The Land of The Lord of the Rings</p>
+        <p class="hero-tagline">From the peaceful hills of the Shire to the ancient realms beyond, an adventure awaits around every path.</p>
+        <div class="hero-cta-row"><a href="#realms" class="btn">Explore the Realms</a><a href="#map" class="btn btn-outline">View Park Map</a></div>
+      </div></div>
+      <section class="info-section">
+        <div class="info-logo-side"><img src="images/lord-rings-png-logo-16.png" alt="Middle-earth emblem"></div>
+        <div class="info-text-side"><p class="info-tagline">From the Quaint Hobbiton<br>to the Elegant Rivendell</p><div class="info-divider"></div>
+          <p class="info-desc">Middle-earth offers a glimpse into the magical world of Tolkien's creation. Travel through five distinct regions, each with attractions, character encounters, dining, and unforgettable adventures.</p>
         </div>
-        <div class="slide slide-2">
-        </div>
-        <div class="slide slide-3">
-        </div>
-        <div class="slide slide-4">
-        </div>
+      </section>
+      <section class="slideshow-section" aria-label="Park regions">
+        <div class="slideshow-track-outer"><div class="slideshow-track" id="slideTrack">
+          <div class="slide slide-1" role="img" aria-label="Hobbiton"></div><div class="slide slide-2" role="img" aria-label="Rivendell"></div><div class="slide slide-3" role="img" aria-label="A Middle-earth portal"></div><div class="slide slide-4" role="img" aria-label="The Mines of Moria"></div>
+        </div><button class="slide-nav slide-prev" id="slidePrev" type="button" aria-label="Previous slide">&#8592;</button><button class="slide-nav slide-next" id="slideNext" type="button" aria-label="Next slide">&#8594;</button></div>
+        <div class="slide-dots" id="slideDots" aria-label="Choose slide"></div>
+      </section>
+    </section>
 
-      </div>
-      <button class="slide-nav slide-prev" id="slidePrev" aria-label="Previous">&#8592;</button>
-      <button class="slide-nav slide-next" id="slideNext" aria-label="Next">&#8594;</button>
-    </div>
-    <div class="slide-dots" id="slideDots"></div>
-  </section>
-
-  <!-- THINGS TO DO
-       Add images named: attraction-hobbits-tale.jpg, attraction-bamfurlong-farm.jpg, etc. -->
-  <section class="todo-section" id="attractions">
-    <div class="section-header">
-      <h2 class="section-title fade-in">Things to Do</h2>
-      <p style="color: #000;">Middle Earth offers attractions for all ages.</p>
-      <br>
-    </div>
-
-    <div class="attractions-grid">
-
-      <div class="attraction-card fade-in stagger-1">
-        <div class="card-img card-img-hobbits-tale"></div>
-        <div class="card-body">
-          <div class="card-tags">
-            <span class="tag tag-family">Family</span>
-            <span class="tag tag-interactive">Water</span>
+    <!-- EXPLORE THE REALMS: five themed regions -->
+    <section class="section realms-section" id="realms">
+      <div class="section-header"><h2 class="section-title">Explore the Realms</h2><p class="section-desc">Journey through five distinct lands, each with its own atmosphere, attractions, music, and special experiences.</p><div class="section-ornament"></div></div>
+      <div class="realms-grid">
+        <article class="realm-card" data-realm="fangorn">
+          <div class="realm-gallery" data-gallery>
+            <img src="images/treebeard.jpg" alt="The ancient woodland of Fangorn Forest">
+            <button class="realm-prev" type="button" aria-label="Previous Fangorn image">&#8592;</button><button class="realm-next" type="button" aria-label="Next Fangorn image">&#8594;</button><div class="realm-dots"></div>
           </div>
-          <h3 class="card-title">There and Back Again: A Hobbit's Tale</h3>
-          <p class="card-desc">Bilbo Baggins retells his epic journey to his nephew Frodo who has just moved into Bag End.</p>
-          <button class="btn-learn">POV</button>
-          <button class="btn-learn">Queue</button>
-        </div>
-      </div>
-
-      <div class="attraction-card fade-in stagger-2">
-        <div class="card-img card-img-bamfurlong"></div>
-        <div class="card-body">
-          <div class="card-tags">
-            <span class="tag tag-kids">Kid-Friendly</span>
-            <span class="tag tag-interactive">Playground</span>
+          <div class="realm-content"><p class="realm-kicker">The Forest of the Ents</p><h3 class="realm-title">Fangorn Forest</h3><p class="realm-description">Enter an ancient woodland of towering trees, quiet paths, and hidden life. This mysterious forest is home to the Ents and offers a slower, nature-focused experience.</p>
+            <p class="realm-links-heading">Attractions &amp; Experiences</p><div class="realm-links"><a class="realm-link" href="#attraction-treebeard">Meet Treebeard</a></div>
           </div>
-          <h3 class="card-title">Bamfurlong's Farm</h3>
-          <p class="card-desc">Made for all ages, this interactive farm grounds allows young visitors to play.</p>
-        </div>
-      </div>
-
-      <div class="attraction-card fade-in stagger-3">
-        <div class="card-img card-img-gwaihir-flight"></div>
-        <div class="card-body">
-          <div class="card-tags">
-            <span class="tag tag-thrill">Thrill</span>
-            <span class="tag tag-motion">Motion Simulated</span>
+        </article>
+        <article class="realm-card" data-realm="hobbiton">
+          <div class="realm-gallery" data-gallery>
+            <img src="images/hobbiton.jpg" alt="The green hills of Hobbiton">
+            <button class="realm-prev" type="button" aria-label="Previous Hobbiton image">&#8592;</button><button class="realm-next" type="button" aria-label="Next Hobbiton image">&#8594;</button><div class="realm-dots"></div>
           </div>
-          <h3 class="card-title">Gwaihir Flight: Adventure Over Middle-Earth</h3>
-          <p class="card-desc">Let Gwaihir, the Great Eagle, be your guide as you soar over the breathtaking landscapes of Middle-earth.</p>
-          <button class="btn-learn">POV</button>
-          <button class="btn-learn">Queue</button>
-        </div>
-      </div>
-
-      <div class="attraction-card fade-in stagger-4">
-        <div class="card-img card-img-stage-elron"></div>
-        <div class="card-body">
-          <div class="card-tags">
-            <span class="tag tag-dining">Dining</span>
-            <span class="tag tag-show">Show</span>
+          <div class="realm-content"><p class="realm-kicker">A Quiet Corner of the Shire</p><h3 class="realm-title">Hobbiton</h3><p class="realm-description">Wander through rolling green hills, cozy hobbit-holes, and welcoming gardens. Hobbiton is a relaxed, family-friendly region made for exploration at an easy pace.</p>
+            <p class="realm-links-heading">Attractions &amp; Experiences</p><div class="realm-links"><a class="realm-link" href="#attraction-hobbits-tale">There and Back Again</a><a class="realm-link" href="#attraction-bamfurlong">Bamfurlong's Farm</a></div>
+            <p class="realm-links-heading">Dining</p><div class="realm-links"><a class="realm-link" href="#dining-rosie">Rosie's Garden</a><a class="realm-link" href="#dining-dragon">Green Dragon</a></div>
           </div>
-          <h3 class="card-title">The Stage of Elrond</h3>
-          <p class="card-desc">Experience the magic of Middle-earth through captivating performances and storytelling.</p>
-        </div>
+        </article>
+        <article class="realm-card" data-realm="bree">
+          <div class="realm-gallery" data-gallery>
+            <img src="images/bree.jpg" alt="A view along the road toward Bree">
+            <button class="realm-prev" type="button" aria-label="Previous Bree image">&#8592;</button><button class="realm-next" type="button" aria-label="Next Bree image">&#8594;</button><div class="realm-dots"></div>
+          </div>
+          <div class="realm-content"><p class="realm-kicker">Where Travelers Meet</p><h3 class="realm-title">Bree</h3><p class="realm-description">Step into a lively crossroads of Middle-earth, where travelers gather at welcoming inns, share stories, and prepare for the road ahead.</p>
+            <p class="realm-links-heading">Dining</p><div class="realm-links"><a class="realm-link" href="#dining-prancing-pony">The Prancing Pony</a><a class="realm-link" href="#dining-heathertoes">Heathertoes Grub</a></div>
+          </div>
+        </article>
+        <article class="realm-card" data-realm="moria">
+          <div class="realm-gallery" data-gallery>
+            <img src="images/moria3.jpg" alt="The dark halls of Moria">
+            <button class="realm-prev" type="button" aria-label="Previous Moria image">&#8592;</button><button class="realm-next" type="button" aria-label="Next Moria image">&#8594;</button><div class="realm-dots"></div>
+          </div>
+          <div class="realm-content"><p class="realm-kicker">The Ancient Dwarven Kingdom</p><h3 class="realm-title">Moria</h3><p class="realm-description">Venture beneath the mountains into the vast halls of a once-great dwarven kingdom. Moria brings mystery, dramatic caverns, and the feeling of an expedition into the unknown.</p>
+            <p class="realm-links-heading">Attractions &amp; Experiences</p><div class="realm-links"><a class="realm-link" href="#attraction-mordor">Journey to Mordor</a></div>
+            <p class="realm-links-heading">Dining</p><div class="realm-links"><a class="realm-link" href="#dining-dwarven">Dwarven Delights</a></div>
+          </div>
+        </article>
+        <article class="realm-card" data-realm="rivendell">
+          <div class="realm-gallery" data-gallery>
+            <img src="images/rivendell.jpg" alt="The elven realm of Rivendell">
+            <button class="realm-prev" type="button" aria-label="Previous Rivendell image">&#8592;</button><button class="realm-next" type="button" aria-label="Next Rivendell image">&#8594;</button><div class="realm-dots"></div>
+          </div>
+          <div class="realm-content"><p class="realm-kicker">The Last Homely House</p><h3 class="realm-title">Rivendell</h3><p class="realm-description">Discover an elegant elven sanctuary nestled among waterfalls, ancient trees, and graceful architecture. Rivendell offers a peaceful retreat filled with music, stories, and wonder.</p>
+            <p class="realm-links-heading">Attractions &amp; Experiences</p><div class="realm-links"><a class="realm-link" href="#attraction-gwaihir">Gwaihir Flight</a><a class="realm-link" href="#attraction-stage">The Stage of Elrond</a></div>
+            <p class="realm-links-heading">Dining</p><div class="realm-links"><a class="realm-link" href="#dining-bakery">Elven Bakery</a></div>
+          </div>
+        </article>
       </div>
+    </section>
 
-      <div class="attraction-card fade-in stagger-1">
-        <div class="card-img card-img-journey-mordor"></div>
-        <div class="card-body">
-          <div class="card-tags">
+    <section class="section todo-section" id="attractions">
+      <div class="section-header"><h2 class="section-title">Things to Do</h2><p class="section-desc">Discover adventures, encounters, and experiences for every member of the fellowship.</p><div class="section-ornament"></div></div>
+      <div class="attractions-grid">
+        <article class="attraction-card" id="attraction-hobbits-tale" data-map-link="hobbits-tale"><div class="card-img card-img-hobbits-tale"></div><div class="card-body"><div class="card-tags"><span class="tag">Family</span><span class="tag tag-interactive">Water</span><span class="tag tag-thrill-level">Thrill: 2/5</span></div><h3 class="card-title">There and Back Again: A Hobbit's Tale</h3><p class="card-desc">Bilbo Baggins retells his epic journey to his nephew Frodo, who has just moved into Bag End.</p><div class="card-actions"><a class="btn" type="button" href="https://youtu.be/XTK1QXXuHPU">Queue and POV</a></div></div></article>
+        <article class="attraction-card" id="attraction-bamfurlong" data-map-link="bamfurlong"><div class="card-img card-img-bamfurlong"></div><div class="card-body"><div class="card-tags"><span class="tag">Kid-Friendly</span><span class="tag tag-interactive">Playground</span><span class="tag tag-thrill-level">Thrill: 1/5</span></div><h3 class="card-title">Bamfurlong's Farm</h3><p class="card-desc">Made for all ages, this interactive farm lets young visitors explore, play, and meet the animals.</p></div></article>
+        <article class="attraction-card" id="attraction-gwaihir" data-map-link="gwaihir"><div class="card-img card-img-gwaihir-flight"></div><div class="card-body"><div class="card-tags"><span class="tag tag-thrill">Thrill</span><span class="tag tag-motion">Motion Simulated</span><span class="tag tag-thrill-level">Thrill: 3/5</span></div><h3 class="card-title">Gwaihir Flight: Adventure Over Middle-earth</h3><p class="card-desc">Let Gwaihir, the Great Eagle, be your guide as you soar over the breathtaking landscapes of Middle-earth.</p><div class="card-actions"><a class="btn" type="button" href="https://youtu.be/i50y--g9VI8">Queue</a></div></div></article>
+        <article class="attraction-card" id="attraction-stage" data-map-link="stage"><div class="card-img card-img-stage-elron"></div><div class="card-body"><div class="card-tags"><span class="tag tag-dining">Entertainment</span><span class="tag tag-show">Show</span><span class="tag tag-thrill-level">Thrill: 1/5</span></div><h3 class="card-title">The Stage of Elrond</h3><p class="card-desc">Experience the magic of Middle-earth through captivating performances and storytelling.</p></div></article>
+        <article class="attraction-card" id="attraction-mordor" data-map-link="mordor">
+          <div class="card-img card-img-journey-mordor"></div>
+          <div class="card-body">
+            <div class="card-tags">
             <span class="tag tag-coaster">Roller Coaster</span>
             <span class="tag tag-thrill">Thrill</span>
+            <span class="tag tag-thrill-level">Thrill: 5/5</span>
           </div>
-          <h3 class="card-title">The Lord of the Rings: Journey to Mordor</h3>
-          <p class="card-desc">As Frodo Baggins, Samwise Gamgee, and Gollum embark on their perilous quest to destroy The Ring, you'll experience a thrilling ride.</p>
-          <button class="btn-learn">POV</button>
-          <button class="btn-learn">Queue</button>
-        </div>
-      </div>
-
-      <div class="attraction-card fade-in stagger-2">
-        <div class="card-img card-img-treebeard"></div>
-        <div class="card-body">
-          <div class="card-tags">
-            <span class="tag tag-character">Character Meet</span>
+            <h3 class="card-title">The Lord of the Rings: Journey to Mordor</h3>
+            <p class="card-desc">Join Frodo, Sam, and Gollum on a perilous quest to destroy the One Ring in this thrilling adventure.</p>
+            <div class="card-actions">
+              <a class="btn" type="button" href="https://youtu.be/iWEhYF3nBGg">Queue and POV</a>
+            </div>
           </div>
-          <h3 class="card-title">Treebeard</h3>
-          <p class="card-desc">Meet the wise and ancient Treebeard, guardian of the Ents and protector of the forest.</p>
-        </div>
+        </article>
+        <article class="attraction-card" id="attraction-treebeard" data-map-link="treebeard">
+          <div class="card-img card-img-treebeard"></div><div class="card-body">
+            <div class="card-tags">
+              <span class="tag tag-character">Character Meet</span>
+              <span class="tag tag-thrill-level">Thrill: 1/5</span>
+            </div>
+              <h3 class="card-title">Treebeard</h3>
+              <p class="card-desc">Meet the wise and ancient Treebeard, guardian of the Ents and protector of the forest.</p>
+            </div>
+          </article>
       </div>
+    </section>
 
-    </div>
-  </section>
-
-
-  <section class="dining-section" id="dining">
-    <div class="section-header">
-      <h2 class="section-title fade-in">Explore the Dining<br>of Middle Earth</h2>
-      <p style="color: #000;">From the Pubs of Bree to the Elvish Mana, there is much to eat.</p>
-      <br>
-    </div>
-
-    <div class="dining-grid">
-      <div class="dining-card fade-in stagger-1">
-        <div class="dining-img dining-img-prancing-pony"></div>
-        <div class="dining-body">
-          <span class="dtag dtag-sitdown">Sit Down Dining</span>
-          <h3 class="dining-title">The Prancing Pony</h3>
-          <p class="dining-desc">Sit down in the iconic pub, where the atmosphere is as rich as the ale.</p>
-          
-        </div>
+    <section class="section dining-section" id="dining">
+      <div class="section-header"><h2 class="section-title">Explore the Dining<br>of Middle-earth</h2><p class="section-desc">From the pubs of Bree to elven bakeries, discover the flavors of Middle-earth.</p><div class="section-ornament"></div></div>
+      <div class="dining-grid">
+        <article class="dining-card" id="dining-prancing-pony" data-map-link="prancing-pony"><div class="dining-img dining-img-prancing-pony"></div><div class="dining-body"><span class="dtag dtag-sitdown">Sit Down Dining</span><h3 class="dining-title">The Prancing Pony</h3><p class="dining-desc">Settle into the iconic pub, where the atmosphere is as rich as the ale.</p></div></article>
+        <article class="dining-card" id="dining-heathertoes" data-map-link="heathertoes"><div class="dining-img dining-img-heathertoes-grub"></div><div class="dining-body"><span class="dtag dtag-quick">Quick Service</span><h3 class="dining-title">Heathertoes Grub</h3><p class="dining-desc">Portside of Bree, this location offers the catch of the day.</p></div></article>
+        <article class="dining-card" id="dining-rosie" data-map-link="rosie"><div class="dining-img dining-img-rosies-garden"></div><div class="dining-body"><span class="dtag dtag-quick">Quick Service</span><h3 class="dining-title">Rosie's Garden</h3><p class="dining-desc">A delightful spot for the young adventurer to enjoy fresh meals.</p></div></article>
+        <article class="dining-card" id="dining-dragon" data-map-link="dragon"><div class="dining-img dining-img-green-dragon"></div><div class="dining-body"><span class="dtag dtag-quick">Pub</span><h3 class="dining-title">Green Dragon</h3><p class="dining-desc">Enjoy a warm and inviting atmosphere with a selection of fine drinks and hearty meals.</p></div></article>
+        <article class="dining-card" id="dining-dwarven" data-map-link="dwarven"><div class="dining-img dining-img-dwarven-delights"></div><div class="dining-body"><span class="dtag dtag-snack">Snacks &amp; Beverages</span><h3 class="dining-title">Dwarven Delights</h3><p class="dining-desc">Enjoy Dwarven delicacies forged in the tradition of Erebor.</p></div></article>
+        <article class="dining-card" id="dining-bakery" data-map-link="bakery"><div class="dining-img dining-img-elven-bakery"></div><div class="dining-body"><span class="dtag dtag-snack">Snacks &amp; Beverages</span><h3 class="dining-title">Elven Bakery</h3><p class="dining-desc">Freshly baked pastries and breads made with ingredients from the elven groves.</p></div></article>
       </div>
+    </section>
 
-      <div class="dining-card fade-in stagger-2">
-        <div class="dining-img dining-img-heathertoes-grub"></div>
-        <div class="dining-body">
-          <span class="dtag dtag-quick">Quick Service</span>
-          <h3 class="dining-title">Heathertoes Grub</h3>
-          <p class="dining-desc">Portside of Bree, this location offers the catch of the day.</p>
-          
+    <section class="section map-section" id="map">
+      <div class="section-header"><h2 class="section-title">Explore the Park</h2><p class="section-desc">Choose a marker to discover an attraction or dining location. Selecting a location also highlights its card on the page.</p><div class="section-ornament"></div></div>
+      <div class="map-layout">
+        <div class="map-frame" id="parkMap" aria-label="Interactive illustrated map of Middle-earth">
+          <div class="map-fallback" id="mapFallback"><div><strong>Middle-earth Park Map</strong><span>Add images/middle-earth-park-map.png to display your illustrated park map.</span></div></div>
+          <img class="park-map-art" id="parkMapImage" src="images/middle-earth-park-map.png" alt="Illustrated overhead map of the Middle-earth theme park" onerror="this.style.display='none';">
+          <button class="map-marker marker-hobbiton" type="button" data-map-link="hobbits-tale" aria-label="There and Back Again: A Hobbit's Tale"><span>1</span></button>
+          <button class="map-marker marker-farm" type="button" data-map-link="bamfurlong" aria-label="Bamfurlong's Farm"><span>2</span></button>
+          <button class="map-marker marker-gwaihir" type="button" data-map-link="gwaihir" aria-label="Gwaihir Flight"><span>3</span></button>
+          <button class="map-marker marker-stage" type="button" data-map-link="stage" aria-label="The Stage of Elrond"><span>4</span></button>
+          <button class="map-marker marker-mordor" type="button" data-map-link="mordor" aria-label="Journey to Mordor"><span>5</span></button>
+          <button class="map-marker marker-treebeard" type="button" data-map-link="treebeard" aria-label="Treebeard character meet"><span>6</span></button>
+          <button class="map-marker dining-marker marker-pony" type="button" data-map-link="prancing-pony" aria-label="The Prancing Pony"><span>D1</span></button>
+          <button class="map-marker dining-marker marker-heathertoes" type="button" data-map-link="heathertoes" aria-label="Heathertoes Grub"><span>D2</span></button>
+          <button class="map-marker dining-marker marker-rosie" type="button" data-map-link="rosie" aria-label="Rosie's Garden"><span>D3</span></button>
+          <button class="map-marker dining-marker marker-dragon" type="button" data-map-link="dragon" aria-label="Green Dragon"><span>D4</span></button>
+          <button class="map-marker dining-marker marker-dwarven" type="button" data-map-link="dwarven" aria-label="Dwarven Delights"><span>D5</span></button>
+          <button class="map-marker dining-marker marker-bakery" type="button" data-map-link="bakery" aria-label="Elven Bakery"><span>D6</span></button>
         </div>
+        <aside class="map-side-panel"><h3>Park Directory</h3><p class="map-instructions">Select a numbered marker on the map or choose a location from the directory.</p>
+          <div class="map-legend"><span class="legend-item"><i class="legend-dot"></i> Attractions</span><span class="legend-item"><i class="legend-dot dining"></i> Dining</span></div>
+          <div class="map-selection" id="mapSelection" aria-live="polite"><strong>No location selected</strong><span>Select a map marker or directory item to view a location.</span></div>
+          <p class="map-list-heading">Attractions</p><div class="map-location-list">
+            <button class="map-list-button" type="button" data-map-link="hobbits-tale"><span class="list-number">1</span>There and Back Again</button><button class="map-list-button" type="button" data-map-link="bamfurlong"><span class="list-number">2</span>Bamfurlong's Farm</button><button class="map-list-button" type="button" data-map-link="gwaihir"><span class="list-number">3</span>Gwaihir Flight</button><button class="map-list-button" type="button" data-map-link="stage"><span class="list-number">4</span>The Stage of Elrond</button><button class="map-list-button" type="button" data-map-link="mordor"><span class="list-number">5</span>Journey to Mordor</button><button class="map-list-button" type="button" data-map-link="treebeard"><span class="list-number">6</span>Treebeard</button>
+          </div>
+          <p class="map-list-heading">Dining</p><div class="map-location-list">
+            <button class="map-list-button dining-list" type="button" data-map-link="prancing-pony"><span class="list-number">D1</span>The Prancing Pony</button><button class="map-list-button dining-list" type="button" data-map-link="heathertoes"><span class="list-number">D2</span>Heathertoes Grub</button><button class="map-list-button dining-list" type="button" data-map-link="rosie"><span class="list-number">D3</span>Rosie's Garden</button><button class="map-list-button dining-list" type="button" data-map-link="dragon"><span class="list-number">D4</span>Green Dragon</button><button class="map-list-button dining-list" type="button" data-map-link="dwarven"><span class="list-number">D5</span>Dwarven Delights</button><button class="map-list-button dining-list" type="button" data-map-link="bakery"><span class="list-number">D6</span>Elven Bakery</button>
+          </div><button class="btn map-reset" id="mapReset" type="button">Clear Selection</button>
+        </aside>
       </div>
+    </section>
+  </main>
+  <footer><div class="footer-ornament">Middle-earth</div><div class="footer-logo">The Lands of The Lord of the Rings</div><ul class="footer-links"><li><a href="#realms">Explore the Realms</a></li><li><a href="#attractions">Attractions</a></li><li><a href="#dining">Dining</a></li><li><a href="#map">Park Map</a></li></ul><p class="footer-copy">Dominic Saksa</p></footer>
 
-      <div class="dining-card fade-in stagger-2">
-        <div class="dining-img dining-img-rosies-garden"></div>
-        <div class="dining-body">
-          <span class="dtag dtag-quick">Quick Service</span>
-          <h3 class="dining-title">Rosie's Garden</h3>
-          <p class="dining-desc">A delightful spot for the young adventurer to enjoy fresh meals.</p>
-          
-        </div>
-      </div>
+  <script>
+    // Main slideshow
+    const track=document.getElementById("slideTrack");
+    const slides=Array.from(track.querySelectorAll(".slide"));
+    const dotsContainer=document.getElementById("slideDots");
+    let currentSlide=0,slideTimer;
+    slides.forEach((slide,index)=>{const dot=document.createElement("button");dot.type="button";dot.className="slide-dot"+(index===0?" active":"");dot.setAttribute("aria-label",`Go to slide ${index+1}`);dot.addEventListener("click",()=>goToSlide(index));dotsContainer.appendChild(dot)});
+    function goToSlide(index){currentSlide=(index+slides.length)%slides.length;track.style.transform=`translateX(-${currentSlide*100}%)`;dotsContainer.querySelectorAll(".slide-dot").forEach((dot,i)=>{dot.classList.toggle("active",i===currentSlide);dot.setAttribute("aria-current",i===currentSlide?"true":"false")});restartSlideshow()}
+    function restartSlideshow(){clearInterval(slideTimer);slideTimer=setInterval(()=>goToSlide(currentSlide+1),5000)}
+    document.getElementById("slidePrev").addEventListener("click",()=>goToSlide(currentSlide-1));
+    document.getElementById("slideNext").addEventListener("click",()=>goToSlide(currentSlide+1));
+    restartSlideshow();
 
-      <div class="dining-card fade-in stagger-2">
-        <div class="dining-img dining-img-green-dragon"></div>
-        <div class="dining-body">
-          <span class="dtag dtag-quick">Bar</span>
-          <h3 class="dining-title">Green Dragon</h3>
-          <p class="dining-desc">Enjoy a warm and inviting atmosphere with a selection of fine drinks and hearty meals.</p>
-          
-        </div>
-      </div>
+    // Image sets for the five realm galleries. Add or replace filenames to use more images.
+    const realmImages={
+      rivendell:["images/rivendell.jpg","images/rivendell2.jpg","images/rivendell3.jpg", "images/rivendell4.jpg", "images/rivendell5.jpg"],
+      hobbiton:["images/hobbiton.jpg","images/hobbiton2.jpg","images/hobbiton3.jpg", "images/hobbiton4.jpg", "images/hobbiton5.jpg"],
+      bree:["images/bree.jpg","images/bree2.jpg","images/bree3.jpg"],
+      moria:["images/moria3.jpg","images/moria2.jpg","images/moria.jpg"],
+      fangorn:["images/treebeard.jpg","images/forest2.jpg"]
+    };
+    document.querySelectorAll("[data-gallery]").forEach(gallery=>{
+      const card=gallery.closest(".realm-card");
+      const realm=card.dataset.realm;
+      const images=realmImages[realm];
+      const image=gallery.querySelector("img");
+      const dots=gallery.querySelector(".realm-dots");
+      let active=0;
+      function showImage(index){
+        active=(index+images.length)%images.length;
+        image.style.opacity="0";
+        window.setTimeout(()=>{image.src=images[active];image.style.opacity="1"},120);
+        dots.querySelectorAll(".realm-dot").forEach((dot,i)=>dot.classList.toggle("active",i===active));
+      }
+      images.forEach((src,index)=>{const dot=document.createElement("button");dot.type="button";dot.className="realm-dot"+(index===0?" active":"");dot.setAttribute("aria-label",`Show ${realm} image ${index+1}`);dot.addEventListener("click",()=>showImage(index));dots.appendChild(dot)});
+      gallery.querySelector(".realm-prev").addEventListener("click",()=>showImage(active-1));
+      gallery.querySelector(".realm-next").addEventListener("click",()=>showImage(active+1));
+    });
 
-      <div class="dining-card fade-in stagger-3">
-        <div class="dining-img dining-img-dwarven-delights"></div>
-        <div class="dining-body">
-          <span class="dtag dtag-snack">Snack &amp; Beverages</span>
-          <h3 class="dining-title">Dwarven Delights</h3>
-          <p class="dining-desc">Enjoy Dwarven delicacies forged in the tradition of Erebor.</p>
-          
-        </div>
-      </div>
-
-      <div class="dining-card fade-in stagger-1">
-        <div class="dining-img dining-img-elven-bakery"></div>
-        <div class="dining-body">
-          <span class="dtag dtag-snack">Snack &amp; Beverages</span>
-          <h3 class="dining-title">Elven Bakery</h3>
-          <p class="dining-desc">Freshly baked pastries and breads made with ingredients from the elven groves.</p>
-          
-        </div>
-      </div>
-
-    </div>
-  </section>
-
-</section>
-</main>
-
-<!-- ── FOOTER ──────────────────────────────────────── -->
-<footer>
-  <div class="footer-ornament" style="font-family: 'Uncial Antiqua', system-ui;">Middle Earth</div>
-  <div class="footer-logo" style="font-family: 'Uncial Antiqua', system-ui;">The Lands of Lord of the Rings</div>
-  <ul class="footer-links">
-    <li><a href="#attractions">Attractions</a></li>
-    <li><a href="#dining">Dining</a></li>
-    <li><a href="#videos">Videos</a></li>
-    <li><a href="#map">Map</a></li>
-  </ul>
-  <p class="footer-copy">Dominic Saksa</p>
-</footer>
-
-<script>
-
-  // Slideshow
-  const track = document.getElementById('slideTrack');
-  const slides = track.querySelectorAll('.slide');
-  const dotsContainer = document.getElementById('slideDots');
-  let current = 0, autoTimer;
-
-  slides.forEach((_, i) => {
-    const dot = document.createElement('button');
-    dot.className = 'slide-dot' + (i === 0 ? ' active' : '');
-    dot.setAttribute('aria-label', `Go to slide ${i + 1}`);
-    dot.addEventListener('click', () => goTo(i));
-    dotsContainer.appendChild(dot);
-  });
-
-  function goTo(n) {
-    current = (n + slides.length) % slides.length;
-    track.style.transform = `translateX(-${current * 100}%)`;
-    dotsContainer.querySelectorAll('.slide-dot').forEach((d, i) => d.classList.toggle('active', i === current));
-    resetAuto();
-  }
-  function resetAuto() {
-    clearInterval(autoTimer);
-    autoTimer = setInterval(() => goTo(current + 1), 5000);
-  }
-
-  document.getElementById('slidePrev').addEventListener('click', () => goTo(current - 1));
-  document.getElementById('slideNext').addEventListener('click', () => goTo(current + 1));
-  resetAuto();
-
-  // Scroll fade-in
-  const observer = new IntersectionObserver(entries => {
-    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); } });
-  }, { threshold: 0.12 });
-  document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
-
-  // Header shadow on scroll
-  const header = document.getElementById('site-header');
-  window.addEventListener('scroll', () => {
-    header.style.boxShadow = window.scrollY > 10
-      ? '0 4px 40px rgba(0,0,0,0.7), 0 1px 0 rgba(201,168,76,0.12)'
-      : '0 4px 40px rgba(0,0,0,0.5)';
-  });
-
-  // Video placeholder click
-  document.querySelector('.play-btn').addEventListener('click', () => {
-    alert('To add your video: remove the .video-placeholder div and replace it with a YouTube <iframe> embed.');
-  });
-</script>
+    // Interactive park map
+    const mapLinks=Array.from(document.querySelectorAll("[data-map-link]"));
+    const mapSelection=document.getElementById("mapSelection");
+    const mapLocations={
+      "hobbits-tale":{title:"There and Back Again: A Hobbit's Tale",type:"Attraction",description:"A family water adventure following Bilbo's retelling of his unexpected journey.",thrillLevel:2,image:"images/hobbits-tale.jpg"},
+      "bamfurlong":{title:"Bamfurlong's Farm",type:"Attraction",description:"An interactive farm and play area designed for younger adventurers.",thrillLevel:1,image:"images/bamfurlong-farm.jpg"},
+      "gwaihir":{title:"Gwaihir Flight: Adventure Over Middle-earth",type:"Attraction",description:"A motion-simulated flight above the landscapes of Middle-earth.",thrillLevel:3,image:"images/gwaihir-flight.jpg"},
+      "stage":{title:"The Stage of Elrond",type:"Entertainment",description:"Live performances and storytelling in an elven setting.",thrillLevel:1,image:"images/stage-of-elron.jpg"},
+      "mordor":{title:"The Lord of the Rings: Journey to Mordor",type:"Attraction",description:"A thrilling coaster adventure on the quest to destroy the One Ring.",thrillLevel:5,image:"images/journey-to-mordor.jpg"},
+      "treebeard":{title:"Treebeard",type:"Character Encounter",description:"Meet the ancient guardian of the Ents.",thrillLevel:1,image:"images/treebeard.jpg"},
+      "prancing-pony":{title:"The Prancing Pony",type:"Dining",description:"A sit-down dining experience in the iconic inn of Bree.",image:"images/prancing-pony.jpg"},
+      "heathertoes":{title:"Heathertoes Grub",type:"Dining",description:"Quick-service seafood and the catch of the day.",image:"images/heathertoes-grub.jpg"},
+      "rosie":{title:"Rosie's Garden",type:"Dining",description:"A welcoming quick-service restaurant for the whole family.",image:"images/rosies-garden.jpg"},
+      "dragon":{title:"Green Dragon",type:"Dining",description:"A cozy pub serving hearty meals and drinks.",image:"images/green-dragon.jpg"},
+      "dwarven":{title:"Dwarven Delights",type:"Dining",description:"Snacks and beverages inspired by the traditions of Erebor.",image:"images/dwarven.jpg"},
+      "bakery":{title:"Elven Bakery",type:"Dining",description:"Fresh pastries and breads from the elven groves.",image:"images/elven_bakery.jpg"}
+    };
+    function selectMapLocation(id){
+      const location=mapLocations[id];if(!location)return;
+      mapLinks.forEach(element=>{const active=element.dataset.mapLink===id;element.classList.toggle("active",active);if(element.matches("button")&&(element.classList.contains("map-marker")||element.classList.contains("map-list-button")))element.setAttribute("aria-pressed",active?"true":"false")});
+      document.querySelectorAll(".attraction-card,.dining-card").forEach(card=>card.classList.remove("map-selected"));
+      const selectedCard=document.querySelector(`[data-map-link="${id}"].attraction-card,[data-map-link="${id}"].dining-card`);
+      if(selectedCard)selectedCard.classList.add("map-selected");
+      mapSelection.replaceChildren();
+      const title=document.createElement("strong");title.textContent=location.title;
+      const description=document.createElement("span");description.textContent=location.description;
+      mapSelection.append(title,description);
+      if(location.thrillLevel!==undefined){
+        const meter=document.createElement("div");meter.className="map-thrill";
+        const label=document.createElement("span");label.className="map-thrill-label";label.textContent=`Thrill Level: ${location.thrillLevel}/5`;
+        const bars=document.createElement("div");bars.className="map-thrill-bars";bars.setAttribute("aria-label",`Thrill level ${location.thrillLevel} out of 5`);
+        for(let i=1;i<=5;i++){const bar=document.createElement("span");if(i<=location.thrillLevel)bar.classList.add("filled");bars.appendChild(bar)}
+        meter.append(label,bars);mapSelection.appendChild(meter);
+      }
+      if(location.image){const image=document.createElement("img");image.className="map-selection-image";image.src=location.image;image.alt=location.title;image.loading="lazy";mapSelection.appendChild(image)}
+    }
+    function clearMapSelection(){
+      mapLinks.forEach(element=>{element.classList.remove("active");if(element.matches("button"))element.setAttribute("aria-pressed","false")});
+      document.querySelectorAll(".attraction-card,.dining-card").forEach(card=>card.classList.remove("map-selected"));
+      const title=document.createElement("strong");title.textContent="No location selected";
+      const description=document.createElement("span");description.textContent="Select a map marker or directory item to view a location.";
+      mapSelection.replaceChildren(title,description);
+    }
+    mapLinks.forEach(element=>element.addEventListener("click",()=>selectMapLocation(element.dataset.mapLink)));
+    document.getElementById("mapReset").addEventListener("click",clearMapSelection);
+    const parkMapImage=document.getElementById("parkMapImage"),mapFallback=document.getElementById("mapFallback");
+    parkMapImage.addEventListener("load",()=>{mapFallback.style.display="none";parkMapImage.style.display="block"});
+  </script>
 </body>
 </html>
